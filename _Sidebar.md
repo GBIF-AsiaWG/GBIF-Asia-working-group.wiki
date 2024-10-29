@@ -1,28 +1,39 @@
-- **Research**
+- Research
   - [Research Overview](Research/Overview)
-  - [Current Projects](Research/Current-Projects)
+  - [Ongoing Studies](Research/Ongoing-Studies)
   - [Publications](Research/Publications)
-  - [Research Tools](Research/Tools)
+  - [Research Partners](Research/Partners)
 
-- **Decision-Making**
-  - [Decision Support](Decision-Making/Support)
-  - [Policy Briefs](Decision-Making/Policy-Briefs)
+- Decision-Making
+  - [Decision Support Tools](Decision-Making/Tools)
+  - [Policy Implications](Decision-Making/Policy-Implications)
   - [Case Studies](Decision-Making/Case-Studies)
 
-- **Community**
-  - [Community Guidelines](Community/Guidelines)
+- Community
+  - [Community Engagement](Community/Engagement)
   - [Member Profiles](Community/Member-Profiles)
   - [Events](Community/Events)
-  - [Discussion Forum](Community/Discussion-Forum)
+  - [Forums](Community/Forums)
 
-- **Data**
+- Data
   - [Data Portal](Data/Portal)
-  - [Data Contributions](Data/Contributions)
   - [Data Usage](Data/Usage)
-  - [Data Reports](Data/Reports)
+  - [Data Contributions](Data/Contributions)
+  - [Data Analysis Reports](Data/Analysis-Reports)
 
-- **General**
+- Newsletter
+  - [Latest Issue](Newsletter/Latest-Issue)
+  - [Archive](Newsletter/Archive)
+  - [Subscribe](Newsletter/Subscribe)
+
+- Resources
+  - [About GBIF](Resources/About-GBIF)
+  - [GBIF Asia](Resources/GBIF-Asia)
+  - [GBIF Global](https://www.gbif.org/)
+  - [GBIF Asia Regional Node](https://www.gbif.org/asia)
+
+- General
   - [Home](Home)
-  - [About](About)
-  - [Contact](Contact)
+  - [About Us](About-Us)
+  - [Contact Us](Contact-Us)
   - [Contribute](Contribute)
