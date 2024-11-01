@@ -1,18 +1,18 @@
-- Research
+- Science and Research
   - [Research Overview](Research/Overview)
   - [Ongoing Studies](Research/Ongoing-Studies)
   - [Publications](Research/Publications)
   - [Research Partners](Research/Partners)
-- Decision-Making
+- Policy and Partnerships
   - [Decision Support Tools](Decision-Making/Tools)
   - [Policy Implications](Decision-Making/Policy-Implications)
   - [Case Studies](Decision-Making/Case-Studies)
-- Community
+- Community and Capacity
   - [Community Engagement](Community/Engagement)
   - [Member Profiles](Community/Member-Profiles)
   - [Events](Community/Events)
   - [Forums](Community/Forums)
-- Data
+- Infrastructure and data products
   - [Data Portal](Data/Portal)
   - [Data Usage](Data/Usage)
   - [Data Contributions](Data/Contributions)
