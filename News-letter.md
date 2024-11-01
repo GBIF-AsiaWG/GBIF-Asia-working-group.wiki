@@ -1,6 +1,6 @@
 # 2024
 ## October
-### Announcement of The Third International Symposium of Mapping Asia Plants
+### 1. Announcement of The Third International Symposium of Mapping Asia Plants
 [Mapping Asia Plants (MAP)](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)
 
 Asia, abundant in plant biodiversity, holds invaluable information that is crucial for advancing biodiversity research and enhancing conservation initiatives. To enhance collaboration and the sharing of research in Asia and neighboring regions, the Biodiversity Committee of the Chinese Academy of Sciences (BC-CAS) and the Xinjiang Institute of Ecology and Geography, CAS with support from the Alliance of International Science Organizations (ANSO), are planning to host The Third International Symposium of Mapping Asia Plants in **Beijing, China, on November 25-26, 2024**.
