@@ -29,7 +29,7 @@
 
 **3.[As Nepal counts its snow leopards, even the best estimate is still a guess](https://news.mongabay.com/2024/10/as-nepal-counts-its-snow-leopards-even-the-best-estimate-is-still-a-guess/)**
 
-*4.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)***
+**4.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)**
 
 **5.[As Kathmandu’s birds get used to humans, biodiversity suffers, studies show](https://news.mongabay.com/2024/10/as-kathmandus-birds-get-used-to-humans-biodiversity-suffers-studies-show/)**
 
@@ -65,7 +65,17 @@ Both international and domestic experts will be warmly welcome to participate in
 Look forward to meeting with you in China.
 
 ### Infrastructure and data products
-1. [Genomic exploration of the endangered oriental stork, Ciconia boyciana, sheds light on migration adaptation and future conservation](https://mp.weixin.qq.com/s?__biz=MzA4OTc5OTg4NA==&mid=2456669512&idx=1&sn=f8f75fa5058a54e5d3761067567a80bb&chksm=86d46945f2f49c68c3e3d03e5c734876bf3c994f4edab8e7ee62ff7767b8f467553bc8df08d1&scene=126&sessionid=1731302907#rd)
+**1.[Ecological monitoring data of wetlands and detention ponds under the jurisdiction of the Water Resources Engineering Department of the Taipei City Government's Public Works Bureau](https://www.gbif.org/dataset/ba58cb3b-4d27-49fb-ab9a-9de29e734864)(GBIF dataset, 11,147 records, published on October 29, 2024)**
+
+**2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
+
+**3.[FernGreenList ver. 2.0: an updated version of check list of wild ferns and lycophytes in Japan](https://www.gbif.org/dataset/3d6f4fa4-a27b-4b62-b476-fa0f300d7c47)(GBIF dataset, 1,117 records, published on October 17, 2024)**
+
+**4.[The dataset of Biodiversity of Phong Nha - Ke Bang National Park, Quang Binh province, Vietnam](https://www.gbif.org/dataset/777dddfc-9b3a-4a68-a2a2-464275f52197)(GBIF dataset, 497 records, published on October 14, 2024)**
+
+**5.[The result of bioblitz conducted by Seongnam City at Namhansanseong Fortress in Korea, Republic of](https://www.gbif.org/dataset/df9ab209-c683-40b9-9862-878ef3192965)(GBIF dataset, 895 records, published on October 2, 2024)**
+
+**6. [Genomic exploration of the endangered oriental stork, Ciconia boyciana, sheds light on migration adaptation and future conservation](https://mp.weixin.qq.com/s?__biz=MzA4OTc5OTg4NA==&mid=2456669512&idx=1&sn=f8f75fa5058a54e5d3761067567a80bb&chksm=86d46945f2f49c68c3e3d03e5c734876bf3c994f4edab8e7ee62ff7767b8f467553bc8df08d1&scene=126&sessionid=1731302907#rd)**
 
 The oriental stork, Ciconia boyciana, is an endangered migratory bird listed on the International Union for Conservation of Nature’s Red List. The bird population has experienced a rapid decline in the past decades, with nest __cpLocations and stop-over sites largely degraded due to human–bird conflicts. Multipronged conservation efforts are required to secure the future of oriental storks. 
 
