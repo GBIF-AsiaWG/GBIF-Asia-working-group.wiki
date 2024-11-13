@@ -1,12 +1,17 @@
 # 2024
 ## October
 ### Science and Research
-** 1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
+**1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
+**2.[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
 
 ### Policy and Partnerships
+**1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
+**2.[Empowering coastal communities: IUCN Pakistan awards small grants](https://iucn.org/story/202410/empowering-coastal-communities-iucn-pakistan-awards-small-grants)**
 
 ### Community and Capacity
-**1. [Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
+**1.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
+**2.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
+**3.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
 
 Asia, abundant in plant biodiversity, holds invaluable information that is crucial for advancing biodiversity research and enhancing conservation initiatives. To enhance collaboration and the sharing of research in Asia and neighboring regions, the Biodiversity Committee of the Chinese Academy of Sciences (BC-CAS) and the Xinjiang Institute of Ecology and Geography, CAS with support from the Alliance of International Science Organizations (ANSO), are planning to host The Third International Symposium of Mapping Asia Plants in **Beijing, China, on November 25-26, 2024**.
 
