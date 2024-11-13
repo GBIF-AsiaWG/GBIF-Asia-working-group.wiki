@@ -1,17 +1,56 @@
 # 2024
 ## October
 ### Science and Research
-**1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
-**2.[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
+**1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (Bulbophyllum odoratissimum) and its main phorophyte (Pistacia weinmannifolia)](https://www.nature.com/articles/s41598-024-73248-4)**
+
+**2.[Xanthium strumarium L., an invasive species in the subtropics: prediction of potential distribution areas and climate adaptability in Pakistan](https://link.springer.com/article/10.1186/s12862-024-02310-6)(BMC Ecology and Evolution, DOI: 10.1186/s12862-024-02310-6)**
+
+**3.[Genetic diversity and population structure of threatened Calamus species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)(Tree Genetics & Genomes, DOI: 10.1007/s11295-024-01671-9)**
+
+**4.[The influence of climate change on the potential distribution of Ageratum conyzoides in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
+
+**5.[Modeling the Current and Future Distribution of Indianthus virgatus (Roxb.) Suksathan & Borchs.: A Monotypic Plant Endemic to the Western Ghats-Sri Lanka Biodiversity Hotspot](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70489)**
+
+**6.[Comparison of GARP and MaxEnt in Modeling Current and Future Geographic Distribution of Ceracris nigricornis Walker (Acrididae, Orthoptera) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70439)**
+
+**7.[The influence of climate change on the potential distribution of Ageratum conyzoides in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
+
+**8.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
+
+**9.[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
+
+**10.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
+
 
 ### Policy and Partnerships
 **1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
+
 **2.[Empowering coastal communities: IUCN Pakistan awards small grants](https://iucn.org/story/202410/empowering-coastal-communities-iucn-pakistan-awards-small-grants)**
 
+**3.[As Nepal counts its snow leopards, even the best estimate is still a guess](https://news.mongabay.com/2024/10/as-nepal-counts-its-snow-leopards-even-the-best-estimate-is-still-a-guess/)**
+
+*4.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)***
+
+**5.[As Kathmandu’s birds get used to humans, biodiversity suffers, studies show](https://news.mongabay.com/2024/10/as-kathmandus-birds-get-used-to-humans-biodiversity-suffers-studies-show/)**
+
+**6.[Switzerland-Japan Economic Forum 2024: “Biodiversity in Crisis: How Can We Drive the Transformation Towards Regenerative Economies?”](https://sccij.jp/news/switzerland-japan-economic-forum-2024-report/)**
+
+**7.[Financing biodiversity and nature amidst debt distress in Sri Lanka](https://www.ft.lk/columns/Financing-biodiversity-and-nature-amidst-debt-distress-in-Sri-Lanka/4-768352)**
+
 ### Community and Capacity
-**1.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
-**2.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
-**3.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
+**1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
+
+**2.[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
+
+**3.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
+
+**4.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
+
+**5.[Canopy bridges serve a lifeline for Sumatra’s tree-dwelling primates](https://news.mongabay.com/2024/10/sumatra-orangutan-forest-fragmentation-canopy-bridge-endangered-wildlife-roads-primates/)**
+
+**6.[Asia Nature Challenge Project in iNaturalist has reached 10,000 Species Milestone](https://www.inaturalist.org/projects/asia-nature-challenge-2024/journal/100646-10-000-species-milestone-reached)**
+
+**7.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
 
 Asia, abundant in plant biodiversity, holds invaluable information that is crucial for advancing biodiversity research and enhancing conservation initiatives. To enhance collaboration and the sharing of research in Asia and neighboring regions, the Biodiversity Committee of the Chinese Academy of Sciences (BC-CAS) and the Xinjiang Institute of Ecology and Geography, CAS with support from the Alliance of International Science Organizations (ANSO), are planning to host The Third International Symposium of Mapping Asia Plants in **Beijing, China, on November 25-26, 2024**.
 
