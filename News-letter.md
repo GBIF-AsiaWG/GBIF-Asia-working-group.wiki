@@ -1,6 +1,6 @@
 # 2024
 ## October
-### Science and Research
+### Science and Research(Recent journal articles with GBIF data use)
 **1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (Bulbophyllum odoratissimum) and its main phorophyte (Pistacia weinmannifolia)](https://www.nature.com/articles/s41598-024-73248-4)**
 
 **2.[Xanthium strumarium L., an invasive species in the subtropics: prediction of potential distribution areas and climate adaptability in Pakistan](https://link.springer.com/article/10.1186/s12862-024-02310-6)(BMC Ecology and Evolution, DOI: 10.1186/s12862-024-02310-6)**
@@ -37,6 +37,10 @@
 
 **7.[Financing biodiversity and nature amidst debt distress in Sri Lanka](https://www.ft.lk/columns/Financing-biodiversity-and-nature-amidst-debt-distress-in-Sri-Lanka/4-768352)**
 
+**8.[The Asian Development Bank (ADB) Issues its First Biodiversity and Nature Bond](https://www.adb.org/news/adb-issues-its-first-biodiversity-and-nature-bond)**
+
+**9.[Current trends suggest most Asian countries are unlikely to meet future biodiversity targets on protected areas](https://pipap.sprep.org/content/current-trends-suggest-most-asian-countries-are-unlikely-meet-future-biodiversity-targets)**
+
 ### Community and Capacity
 **1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
 
@@ -50,7 +54,9 @@
 
 **6.[Asia Nature Challenge Project in iNaturalist has reached 10,000 Species Milestone](https://www.inaturalist.org/projects/asia-nature-challenge-2024/journal/100646-10-000-species-milestone-reached)**
 
-**7.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
+**7.[ASEAN Centre for Biodiversity(ACB), KfW celebrates a decade of conserving biodiversity and empowering ASEAN communities](https://www.aseanbiodiversity.org/news-events-jobs/acb-kfw-celebrates-a-decade-of-conserving-biodiversity-and-empowering-asean-communities/)**
+
+**8.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
 
 Asia, abundant in plant biodiversity, holds invaluable information that is crucial for advancing biodiversity research and enhancing conservation initiatives. To enhance collaboration and the sharing of research in Asia and neighboring regions, the Biodiversity Committee of the Chinese Academy of Sciences (BC-CAS) and the Xinjiang Institute of Ecology and Geography, CAS with support from the Alliance of International Science Organizations (ANSO), are planning to host The Third International Symposium of Mapping Asia Plants in **Beijing, China, on November 25-26, 2024**.
 
@@ -64,7 +70,7 @@ The following topics will be discussed during the meeting:
 Both international and domestic experts will be warmly welcome to participate in and share their progress and insights of plants in Asia, either virtually or in person. If you have any questions, please feel free to contact us.
 Look forward to meeting with you in China.
 
-### Infrastructure and data products
+### Infrastructure and data products(Data newly published on GBIF or other repository)
 **1.[Ecological monitoring data of wetlands and detention ponds under the jurisdiction of the Water Resources Engineering Department of the Taipei City Government's Public Works Bureau](https://www.gbif.org/dataset/ba58cb3b-4d27-49fb-ab9a-9de29e734864)(GBIF dataset, 11,147 records, published on October 29, 2024)**
 
 **2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
