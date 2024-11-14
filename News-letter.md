@@ -13,13 +13,11 @@
 
 **6.[Comparison of GARP and MaxEnt in Modeling Current and Future Geographic Distribution of Ceracris nigricornis Walker (Acrididae, Orthoptera) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70439)**
 
-**7.[The influence of climate change on the potential distribution of Ageratum conyzoides in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
+**7.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
 
-**8.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
+**8.[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
 
-**9.[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
-
-**10.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
+**9.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
 
 
 ### Policy and Partnerships
