@@ -18,7 +18,7 @@
 **8.[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
 
 **9.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
-
+**10.[Prediction of Potential Suitable Area of Ziziphus jujube in Tuha Basin Based on MaxEnt Model(in Chinese)](https://www.casb.org.cn/CN/10.11924/j.issn.1000-6850.casb2023-0900)**
 
 ### Policy and Partnerships
 **1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
