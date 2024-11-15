@@ -3,7 +3,7 @@
 ### Science and Research(Recent journal articles with GBIF data use)
 **1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (Bulbophyllum odoratissimum) and its main phorophyte (Pistacia weinmannifolia)](https://www.nature.com/articles/s41598-024-73248-4)**
 
-**2.[Xanthium strumarium L., an invasive species in the subtropics: prediction of potential distribution areas and climate adaptability in Pakistan](https://link.springer.com/article/10.1186/s12862-024-02310-6)(BMC Ecology and Evolution, DOI: 10.1186/s12862-024-02310-6)**
+**2.(Deleted!!)[Xanthium strumarium L., an invasive species in the subtropics: prediction of potential distribution areas and climate adaptability in Pakistan](https://link.springer.com/article/10.1186/s12862-024-02310-6)(BMC Ecology and Evolution, DOI: 10.1186/s12862-024-02310-6)**
 
 **3.[Genetic diversity and population structure of threatened Calamus species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)(Tree Genetics & Genomes, DOI: 10.1007/s11295-024-01671-9)**
 
@@ -15,7 +15,7 @@
 
 **7.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
 
-**8.[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
+**8.(Deleted!!)[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
 
 **9.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
 
@@ -26,15 +26,15 @@
 
 **2.[Empowering coastal communities: IUCN Pakistan awards small grants](https://iucn.org/story/202410/empowering-coastal-communities-iucn-pakistan-awards-small-grants)**
 
-**3.[As Nepal counts its snow leopards, even the best estimate is still a guess](https://news.mongabay.com/2024/10/as-nepal-counts-its-snow-leopards-even-the-best-estimate-is-still-a-guess/)**
+**3.(Deleted!!)[As Nepal counts its snow leopards, even the best estimate is still a guess](https://news.mongabay.com/2024/10/as-nepal-counts-its-snow-leopards-even-the-best-estimate-is-still-a-guess/)**
 
 **4.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)**
 
-**5.[As Kathmandu’s birds get used to humans, biodiversity suffers, studies show](https://news.mongabay.com/2024/10/as-kathmandus-birds-get-used-to-humans-biodiversity-suffers-studies-show/)**
+**5.(Deleted!!)[As Kathmandu’s birds get used to humans, biodiversity suffers, studies show](https://news.mongabay.com/2024/10/as-kathmandus-birds-get-used-to-humans-biodiversity-suffers-studies-show/)**
 
 **6.[Switzerland-Japan Economic Forum 2024: “Biodiversity in Crisis: How Can We Drive the Transformation Towards Regenerative Economies?”](https://sccij.jp/news/switzerland-japan-economic-forum-2024-report/)**
 
-**7.[Financing biodiversity and nature amidst debt distress in Sri Lanka](https://www.ft.lk/columns/Financing-biodiversity-and-nature-amidst-debt-distress-in-Sri-Lanka/4-768352)**
+**7.(Deleted!!)[Financing biodiversity and nature amidst debt distress in Sri Lanka](https://www.ft.lk/columns/Financing-biodiversity-and-nature-amidst-debt-distress-in-Sri-Lanka/4-768352)**
 
 **8.[The Asian Development Bank (ADB) Issues its First Biodiversity and Nature Bond](https://www.adb.org/news/adb-issues-its-first-biodiversity-and-nature-bond)**
 
@@ -43,13 +43,13 @@
 ### Community and Capacity
 **1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
 
-**2.[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
+**2.(Deleted!!)[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
 
 **3.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
 
 **4.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
 
-**5.[Canopy bridges serve a lifeline for Sumatra’s tree-dwelling primates](https://news.mongabay.com/2024/10/sumatra-orangutan-forest-fragmentation-canopy-bridge-endangered-wildlife-roads-primates/)**
+**5.(Deleted!!)[Canopy bridges serve a lifeline for Sumatra’s tree-dwelling primates](https://news.mongabay.com/2024/10/sumatra-orangutan-forest-fragmentation-canopy-bridge-endangered-wildlife-roads-primates/)**
 
 **6.[Asia Nature Challenge Project in iNaturalist has reached 10,000 Species Milestone](https://www.inaturalist.org/projects/asia-nature-challenge-2024/journal/100646-10-000-species-milestone-reached)**
 
@@ -80,7 +80,7 @@ Look forward to meeting with you in China.
 
 **5.[The result of bioblitz conducted by Seongnam City at Namhansanseong Fortress in Korea, Republic of](https://www.gbif.org/dataset/df9ab209-c683-40b9-9862-878ef3192965)(GBIF dataset, 895 records, published on October 2, 2024)**
 
-**6. [Genomic exploration of the endangered oriental stork, Ciconia boyciana, sheds light on migration adaptation and future conservation](https://mp.weixin.qq.com/s?__biz=MzA4OTc5OTg4NA==&mid=2456669512&idx=1&sn=f8f75fa5058a54e5d3761067567a80bb&chksm=86d46945f2f49c68c3e3d03e5c734876bf3c994f4edab8e7ee62ff7767b8f467553bc8df08d1&scene=126&sessionid=1731302907#rd)**
+**6. (Deleted!!)[Genomic exploration of the endangered oriental stork, Ciconia boyciana, sheds light on migration adaptation and future conservation](https://mp.weixin.qq.com/s?__biz=MzA4OTc5OTg4NA==&mid=2456669512&idx=1&sn=f8f75fa5058a54e5d3761067567a80bb&chksm=86d46945f2f49c68c3e3d03e5c734876bf3c994f4edab8e7ee62ff7767b8f467553bc8df08d1&scene=126&sessionid=1731302907#rd)**
 
 The oriental stork, Ciconia boyciana, is an endangered migratory bird listed on the International Union for Conservation of Nature’s Red List. The bird population has experienced a rapid decline in the past decades, with nest __cpLocations and stop-over sites largely degraded due to human–bird conflicts. Multipronged conservation efforts are required to secure the future of oriental storks. 
 
