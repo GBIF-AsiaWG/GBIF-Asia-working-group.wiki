@@ -36,21 +36,27 @@ This study used the Maxent model to predict the potential suitable areas for _Zi
 ### Policy and Partnerships
 **1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
 
+IUCN recently added 12 new sites from Brazil, China, Colombia, France, Saudi Arabia, and Zambia to its Green List, recognizing them for effective governance and conservation. These include the Soure Marine Extraction Area in Brazil and Wuyishan National Park in China, increasing the total number of Green List sites to 87 across 20 countries. This addition supports global biodiversity goals, contributing to the 30x30 conservation target by 2030. (edited by Linda)
+
 **2.[Empowering coastal communities: IUCN Pakistan awards small grants](https://iucn.org/story/202410/empowering-coastal-communities-iucn-pakistan-awards-small-grants)**
 
-**3.(Deleted!!)[As Nepal counts its snow leopards, even the best estimate is still a guess](https://news.mongabay.com/2024/10/as-nepal-counts-its-snow-leopards-even-the-best-estimate-is-still-a-guess/)**
+IUCN Pakistan recently awarded small grants to four local NGOs working in coastal areas to enhance the resilience of Pakistan’s coastal ecosystems and communities. Funded by the Prince Albert II of Monaco Foundation, this initiative supports the management and sustainable development of Marine Protected Areas (MPAs), contributing to both local livelihoods and biodiversity conservation. (edited by Linda)
 
-**4.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)**
+**3.[ASEAN Centre for Biodiversity and the United States Announce Protected Area Management Partnership to Mitigate Climate Change](https://www.usaid.gov/asia-regional/press-releases/oct-30-2024-asean-centre-biodiversity-and-united-states-announce-protected-area-management-partnership-mitigate-climate-change)**
 
-**5.(Deleted!!)[As Kathmandu’s birds get used to humans, biodiversity suffers, studies show](https://news.mongabay.com/2024/10/as-kathmandus-birds-get-used-to-humans-biodiversity-suffers-studies-show/)**
+The ASEAN Senior Officials on Environment have endorsed the U.S.-ASEAN Alliance for Protected Area Conservation, a project funded by USAID. This initiative will enhance the management of ASEAN’s 57 Heritage Parks, helping to reduce land-based greenhouse gas emissions and support both climate change mitigation and biodiversity conservation efforts. (edited by Linda)
 
-**6.[Switzerland-Japan Economic Forum 2024: “Biodiversity in Crisis: How Can We Drive the Transformation Towards Regenerative Economies?”](https://sccij.jp/news/switzerland-japan-economic-forum-2024-report/)**
+**4.[Switzerland-Japan Economic Forum 2024: “Biodiversity in Crisis: How Can We Drive the Transformation Towards Regenerative Economies?”](https://sccij.jp/news/switzerland-japan-economic-forum-2024-report/)**
 
-**7.(Deleted!!)[Financing biodiversity and nature amidst debt distress in Sri Lanka](https://www.ft.lk/columns/Financing-biodiversity-and-nature-amidst-debt-distress-in-Sri-Lanka/4-768352)**
+At the 2024 Switzerland-Japan Economic Forum, global leaders urged urgent action on biodiversity loss, with a projected $10 trillion in economic value and 395 million jobs by 2030 from a nature-positive economy. Read the full article for more insights. (edited by Linda)
 
-**8.[The Asian Development Bank (ADB) Issues its First Biodiversity and Nature Bond](https://www.adb.org/news/adb-issues-its-first-biodiversity-and-nature-bond)**
+**5.[The Asian Development Bank (ADB) Issues its First Biodiversity and Nature Bond](https://www.adb.org/news/adb-issues-its-first-biodiversity-and-nature-bond)**
+
+The Asian Development Bank (ADB) issued its first biodiversity and nature-themed bond, valued at A$150 million, to finance sustainable projects across Asia and the Pacific. The 10-year bond was purchased by Dai-ichi Life Insurance Company and arranged by Credit Agricole CIB. Part of ADB’s Theme Bonds for Sustainable Development program, the bond aims to protect and restore biodiversity, aligning with the UN Sustainable Development Goals and the Kunming-Montreal Global Biodiversity Framework. The issuance underscores ADB’s commitment to a nature-positive Asia and the Pacific. (edited by Meiling)
 
 **9.[Current trends suggest most Asian countries are unlikely to meet future biodiversity targets on protected areas](https://pipap.sprep.org/content/current-trends-suggest-most-asian-countries-are-unlikely-meet-future-biodiversity-targets)**
+
+Current trends suggest most Asian countries are unlikely to meet future biodiversity targets. In 2020, Asia’s terrestrial protected area coverage was only 13.2%, well below global goals. To meet the 2030 target, PA expansion must accelerate 2.4–5.9 times. Read the full article for more. (edited by Linda)
 
 ### Community and Capacity
 **1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
