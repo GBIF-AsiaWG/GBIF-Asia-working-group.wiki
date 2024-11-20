@@ -1,25 +1,27 @@
 # 2024
 ## October
 ### Science and Research(Recent journal articles with GBIF data use)
-**1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (Bulbophyllum odoratissimum) and its main phorophyte (Pistacia weinmannifolia)](https://www.nature.com/articles/s41598-024-73248-4)**
+**1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (_Bulbophyllum odoratissimum_) and its main phorophyte (_Pistacia weinmannifolia_)](https://www.nature.com/articles/s41598-024-73248-4)**
 
-**2.(Deleted!!)[Xanthium strumarium L., an invasive species in the subtropics: prediction of potential distribution areas and climate adaptability in Pakistan](https://link.springer.com/article/10.1186/s12862-024-02310-6)(BMC Ecology and Evolution, DOI: 10.1186/s12862-024-02310-6)**
+This study examines the effects of climate change on the medicinal orchid _Bulbophyllum odoratissimum_ and its main host tree _Pistacia weinmannifolia_. The results showed that under the SSP5-8.5 emissions scenario, suitable habitats for both species will decline, particularly in the southern part of their range, with potential habitat loss of over 56%. However, new niches may become available in the northern regions, where the overlap between the orchid and its host tree will increase. The study calls for prioritizing these areas as conservation zones for future preservation of both species.
 
-**3.[Genetic diversity and population structure of threatened Calamus species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)(Tree Genetics & Genomes, DOI: 10.1007/s11295-024-01671-9)**
+**2.[Genetic diversity and population structure of threatened _Calamus_ species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)(Tree Genetics & Genomes, DOI: 10.1007/s11295-024-01671-9)**
 
-**4.[The influence of climate change on the potential distribution of Ageratum conyzoides in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
+This study investigated the genetic diversity and population structure of four threatened _Calamus_ species in India, revealing significant genetic bottlenecks and deviations from Hardy-Weinberg equilibrium, indicating population decline. The research emphasized the need for targeted in-situ and ex-situ conservation strategies, including protecting genetically unique populations and addressing skewed sex ratios. Notably, the study also predicts predicted optimal ecological niches for _C. brandisii_ using MAXENT modeling.
 
-**5.[Modeling the Current and Future Distribution of Indianthus virgatus (Roxb.) Suksathan & Borchs.: A Monotypic Plant Endemic to the Western Ghats-Sri Lanka Biodiversity Hotspot](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70489)**
+**3.[The influence of climate change on the potential distribution of _Ageratum conyzoides_ in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
 
-**6.[Comparison of GARP and MaxEnt in Modeling Current and Future Geographic Distribution of Ceracris nigricornis Walker (Acrididae, Orthoptera) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70439)**
+This study investigated the potential distribution of the invasive plant _Ageratum conyzoides_ in China, using advanced modeling techniques to predict its spread under current and future climate conditions. The results showed that its suitable habitat currently spans 1.47 million km² in central and southern China, and is expected to expand northeastward by 2060. The ensemble model used in this study demonstrated excellent predictive performance, with a TSS of 0.833 and an AUC of 0.971, highlighting the plant's potential risk to local ecosystems and agriculture.
 
-**7.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
+**4.[Modeling the Current and Future Distribution of Indianthus virgatus (Roxb.) Suksathan & Borchs.: A Monotypic Plant Endemic to the Western Ghats-Sri Lanka Biodiversity Hotspot](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70489)**
 
-**8.(Deleted!!)[Genetic Structure of Monochamus alternatus (Hope) in Qinling-Daba Mountains and Expansion Trend: Implications for Pest Prevention and Management](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70373)**
+**5.[Comparison of GARP and MaxEnt in Modeling Current and Future Geographic Distribution of Ceracris nigricornis Walker (Acrididae, Orthoptera) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70439)**
 
-**9.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
+**6.[Predicting the Potential Distribution of Rare and Endangered Emmenopterys henryi in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
 
-**10.[Prediction of Potential Suitable Area of Ziziphus jujube in Tuha Basin Based on MaxEnt Model(in Chinese)](https://www.casb.org.cn/CN/10.11924/j.issn.1000-6850.casb2023-0900)**
+**7.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
+
+**8.[Prediction of Potential Suitable Area of Ziziphus jujube in Tuha Basin Based on MaxEnt Model(in Chinese)](https://www.casb.org.cn/CN/10.11924/j.issn.1000-6850.casb2023-0900)**
 
 ### Policy and Partnerships
 **1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
