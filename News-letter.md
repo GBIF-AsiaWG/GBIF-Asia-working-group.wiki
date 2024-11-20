@@ -61,19 +61,25 @@ Current trends suggest most Asian countries are unlikely to meet future biodiver
 ### Community and Capacity
 **1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
 
-**2.(Deleted!!)[Wings of hope: A transboundary conservation success for the white-rumped vulture in Bangladesh](https://iucn.org/story/202410/wings-hope-transboundary-conservation-success-white-rumped-vulture)**
+The Ministry of Climate Change and Environmental Coordination (MoCC&EC) and Government of Pakistan collaborated with International Network on Bamboo and Rattan (INBAR) and IUCN (International Union for Conservation of Nature), finalising Pakistan's National Bamboo Strategy through two-day national validation workshop. This strategy promotes addressing climate challenges and contributes to sustainable management and economic diversification as part of Pakistan’s broader goals. (edited by WAN Qianruo)
 
-**3.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
+**2.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
 
-**4.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
+Over 20 civil society organisations（CSOs）strengthened communication capacity and skills at a three-day workshop organized by IUCN in Cambodia. Participants also visited the Angkor Centre for Conservation of Biodiversity (ACCB) to put learning into practice. The IUCN will continue to support opportunities for local organizations to develop communication skills. (edited by WAN Qianruo and Meiling)
 
-**5.(Deleted!!)[Canopy bridges serve a lifeline for Sumatra’s tree-dwelling primates](https://news.mongabay.com/2024/10/sumatra-orangutan-forest-fragmentation-canopy-bridge-endangered-wildlife-roads-primates/)**
+**3.[Penning a greener future: Training environmental journalists in Pakistan](https://iucn.org/story/202410/penning-greener-future-training-environmental-journalists-pakistan)**
 
-**6.[Asia Nature Challenge Project in iNaturalist has reached 10,000 Species Milestone](https://www.inaturalist.org/projects/asia-nature-challenge-2024/journal/100646-10-000-species-milestone-reached)**
+IUCN Pakistan supported a two-day training workshop for environmental journalists, conducted in Karachi, Sonmiani, and the Miani Hor mangrove system, Pakistan. This training strengthened the collaboration of IUCN and journalist community, and also made conservation efforts on Pakistan’s coastal ecosystems. (edited by WAN Qianruo)
 
-**7.[ASEAN Centre for Biodiversity(ACB), KfW celebrates a decade of conserving biodiversity and empowering ASEAN communities](https://www.aseanbiodiversity.org/news-events-jobs/acb-kfw-celebrates-a-decade-of-conserving-biodiversity-and-empowering-asean-communities/)**
+**4.[Asia Nature Challenge Project in iNaturalist has reached 10,000 Species Milestone](https://www.inaturalist.org/projects/asia-nature-challenge-2024/journal/100646-10-000-species-milestone-reached)**
 
-**8.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
+iNaturalist recorded over 10,000 species, ranging from insects to trees, contributed by over 5,000 dedicated observers from Asia, as the Asia Nature Challenge reached its milestone.  (edited by WAN Qianruo)
+
+**5.[ASEAN Centre for Biodiversity(ACB), KfW celebrates a decade of conserving biodiversity and empowering ASEAN communities](https://www.aseanbiodiversity.org/news-events-jobs/acb-kfw-celebrates-a-decade-of-conserving-biodiversity-and-empowering-asean-communities/)**
+
+ASEAN Centre for Biodiversity (ACB) has contributed to the achievements of conservation and livelihood development over the past decade through the Small Grants Programme (SGP). Activities include knowledge exchange, a sustainability forum, and the launch of the #ExploreASEAN Knowledge Hub. In addition to developing collaborative management plans for several ASEAN heritage parks in Indonesia and Myanmar, the SGP has launched more than 60 biodiversity-related products and services to support the sustainable development of local communities, and promoted project experience through knowledge products that serve as a reference for other protected areas.  (edited by WAN Qianruo)
+
+**6.[Announcement of The Third International Symposium of Mapping Asia Plants](https://mp.weixin.qq.com/s/Kl4QO6dlmuoP29wsjpbZXA)**
 
 Asia, abundant in plant biodiversity, holds invaluable information that is crucial for advancing biodiversity research and enhancing conservation initiatives. To enhance collaboration and the sharing of research in Asia and neighboring regions, the Biodiversity Committee of the Chinese Academy of Sciences (BC-CAS) and the Xinjiang Institute of Ecology and Geography, CAS with support from the Alliance of International Science Organizations (ANSO), are planning to host The Third International Symposium of Mapping Asia Plants in **Beijing, China, on November 25-26, 2024**.
 
@@ -89,6 +95,8 @@ Look forward to meeting with you in China.
 
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 **1.[Ecological monitoring data of wetlands and detention ponds under the jurisdiction of the Water Resources Engineering Department of the Taipei City Government's Public Works Bureau](https://www.gbif.org/dataset/ba58cb3b-4d27-49fb-ab9a-9de29e734864)(GBIF dataset, 11,147 records, published on October 29, 2024)**
+
+This ecological monitoring data includes 13 wetlands and parks, such as Shezidao Wetland, Daotou Park, and Sheliu Wetland. The survey includes all vertebrates, and invertebrates include butterflies from the order Lepidoptera in the class Insecta, as well as all members of the order Odonata.(edited by Meiling)
 
 **2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
 
