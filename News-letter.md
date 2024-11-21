@@ -96,7 +96,7 @@ Look forward to meeting with you in China.
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 **1.[Ecological monitoring data of wetlands and detention ponds under the jurisdiction of the Water Resources Engineering Department of the Taipei City Government's Public Works Bureau](https://www.gbif.org/dataset/ba58cb3b-4d27-49fb-ab9a-9de29e734864)(GBIF dataset, 11,147 records, published on October 29, 2024)**
 
-This ecological monitoring data includes 13 wetlands and parks, such as Shezidao Wetland, Daotou Park, and Sheliu Wetland. The survey includes all vertebrates, and invertebrates include butterflies from the order Lepidoptera in the class Insecta, as well as all members of the order Odonata.(edited by Meiling)
+This ecological monitoring data includes 13 wetlands and parks, such as Shezidao Wetland, Daotou Park, and Sheliu Wetland. The survey includes all vertebrates, and invertebrates include butterflies from the order Lepidoptera in the class Insecta, as well as all members of the order Odonata. (edited by Meiling)
 
 **2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
 
