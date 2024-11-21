@@ -100,11 +100,19 @@ This ecological monitoring data includes 13 wetlands and parks, such as Shezidao
 
 **2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
 
+This dataset monitoring marine species in Korea includes 750 occurrences, encompassing Mollusca, Porifera, and Arthropoda, recorded between 1954 and 2021. (edited by WAN Qianruo and Meiling)
+
 **3.[FernGreenList ver. 2.0: an updated version of check list of wild ferns and lycophytes in Japan](https://www.gbif.org/dataset/3d6f4fa4-a27b-4b62-b476-fa0f300d7c47)(GBIF dataset, 1,117 records, published on October 17, 2024)**
+
+FernGreenList ver. 2.0 is an updated checklist of wild ferns and lycophytes in Japan. It encompasses a total of 1,117 taxa, which includes 736 species (including subspecies and varieties), four forms, and 377 interspecific hybrids. This represents an increase of 21 taxa from the previous version released in 2017. (edited by WAN Qianruo and Meiling) 
 
 **4.[The dataset of Biodiversity of Phong Nha - Ke Bang National Park, Quang Binh province, Vietnam](https://www.gbif.org/dataset/777dddfc-9b3a-4a68-a2a2-464275f52197)(GBIF dataset, 497 records, published on October 14, 2024)**
 
+This dataset from Phong Nha-Ke Bang National Park, Vietnam, documents biodiversity within the Son Doong cave system, supported by the Vietnam Ministry of Science and Technology. The study, from January 2022 to December 2024, covers a wide range of species including vascular plants, mammals, birds, fish, amphibians, reptiles, and invertebrates, aiming to assess and conserve the area’s unique ecosystems. (edited by Meiling) 
+
 **5.[The result of bioblitz conducted by Seongnam City at Namhansanseong Fortress in Korea, Republic of](https://www.gbif.org/dataset/df9ab209-c683-40b9-9862-878ef3192965)(GBIF dataset, 895 records, published on October 2, 2024)**
+
+This is the result of bioblitz conducted by Seongnam City at Namhansanseong Fortress.  Plants, insects, amphibians reptiles, mushrooms, birds and benthic macroinvertebrates were examined.  The Seongnam Bioblitz records were shared through the citizen science platform ‘NATURING’. (edited by WAN Qianruo) 
 
 **6. (Deleted!!)[Genomic exploration of the endangered oriental stork, Ciconia boyciana, sheds light on migration adaptation and future conservation](https://mp.weixin.qq.com/s?__biz=MzA4OTc5OTg4NA==&mid=2456669512&idx=1&sn=f8f75fa5058a54e5d3761067567a80bb&chksm=86d46945f2f49c68c3e3d03e5c734876bf3c994f4edab8e7ee62ff7767b8f467553bc8df08d1&scene=126&sessionid=1731302907#rd)**
 
