@@ -1,6 +1,6 @@
 # 2024
 ## November
-### Science and Research(Recent journal articles with GBIF data use)
+### Science and Research (Recent journal articles with GBIF data use)
 **1.[Study finds most Asian countries are far behind biodiversity targets for protected areas](https://www.ox.ac.uk/news/2022-11-29-study-finds-most-asian-countries-are-far-behind-biodiversity-targets-protected-areas)**
 
 **2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
