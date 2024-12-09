@@ -1,4 +1,83 @@
 # 2024
+## November
+### Science and Research(Recent journal articles with GBIF data use)
+**1.[Study finds most Asian countries are far behind biodiversity targets for protected areas](https://www.ox.ac.uk/news/2022-11-29-study-finds-most-asian-countries-are-far-behind-biodiversity-targets-protected-areas)**
+
+**2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
+
+**3.[New Data on Distribution of Pleurotus abieticola (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
+
+**4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
+
+
+**5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (Syrmaticus reevesii) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
+
+
+**6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in Scolopendra in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
+
+
+**7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (Osmanthus fragrans) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
+
+
+**8.[Changes in Distribution Ranges of Abies Species Dominating in the Forests of Northeast Asia Since the Last Glacial Maximum](https://onlinelibrary.wiley.com/doi/10.1111/jbi.15057)**
+
+**9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic Changnienia amoena (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
+
+**10.[Accelerated succession in Himalayan alpine treelines under climatic warming](https://www.nature.com/articles/s41477-024-01855-0)**
+
+
+### Policy and Partnerships
+
+**1. [What’s next for ASEAN post COP 16?](https://www.aseanbiodiversity.org/news-events-jobs/whats-next-for-asean-post-cop-16/)**
+
+**2. [Global OECMs Practice: Insights from China and International Case Studies Contribute to Common Pathways for Definition](https://iucn.org/blog/202411/global-oecms-practice-insights-china-and-international-case-studies-contribute-common-1)**
+
+**3. [Alipay Ant Forest and IUCN Red List join forces to increase public awareness on biodiversity and conservation](https://iucn.org/press-release/202411/alipay-ant-forest-and-iucn-red-list-join-forces-increase-public-awareness)**
+
+**4. [Over 40% of coral species face extinction – IUCN Red List](https://iucn.org/press-release/202411/over-40-coral-species-face-extinction-iucn-red-list)**
+
+**5. [COP 16 Decisions Reflection: How It Matters for the SEA Region and Beyond](https://www.greenpeace.org/southeastasia/story/66533/cop-16-decisions-reflection-how-it-matters-for-the-sea-region-and-beyond/)**
+
+**6. [Inside Japan's 100-year project to monitor its deteriorating biodiversity](https://www.japantimes.co.jp/environment/2024/11/02/wildlife/japan-ecosystem-biodiversity-loss/)**
+
+**7. [Partnership for ASEAN youth empowerment forged at UN Biodiversity Conference](https://www.aseanbiodiversity.org/news-events-jobs/partnership-for-asean-youth-empowerment-forged-at-un-biodiversity-conference/)**
+
+**8. [Traditional medicine and biodiversity highlighted at COP16](https://www.who.int/news/item/07-11-2024-cop16-connects-biodiversity-and-health-with-traditional-medicine-as-a-bridge)**
+
+**9. [Asia-Pacific Faces Biodiversity Crisis Amid Conservation Drive](https://evrimagaci.org/tpg/asiapacific-faces-biodiversity-crisis-amid-conservation-drive-61313)**
+
+### Community and Capacity
+
+
+**1. [PRF and ACB to Work Together for ASEAN ENMAPS Initiative](https://www.pemsea.org/resources/news/prf-and-acb-work-together-asean-enmaps-initiative)**
+
+**2. [Call for proposals: 2025 to 2026 Conservation Fund and Hong Kong Biodiversity Conservation Fund](https://www.opcf.org.hk/en/conservation-research/research-funding/funding-application)**
+
+**3. [ACB showcases marine conservation leadership at the East Asian Seas Congress 2024](https://www.aseanbiodiversity.org/news-events-jobs/acb-showcases-marine-conservation-leadership-at-the-east-asian-seas-congress-2024/)**
+
+**4. [Global Panda Partners 2024 conference opens in SW China's Chengdu](https://english.news.cn/asiapacific/20241127/a97aab5e681e423cb0221ff2f03807b3/c.html)**
+
+**5. [Xi'an solar company launches initiative for biodiversity conservation in China](https://govt.chinadaily.com.cn/s/202411/20/WS6740455c498eec7e1f728369/xian-solar-company-launches-initiative-for-biodiversity-conservation.html)**
+
+**6. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
+
+### Infrastructure and data products(Data newly published on GBIF or other repository)
+
+
+**1. [FAO launches inclusive digital tools to support global efforts on biodiversity and ecosystem restoration](https://www.fao.org/ecosystem-restoration-monitoring/news/news-detail/fao-launches-inclusive-digital-tools/en)**
+
+**2. [The Global Biodiversity Standard officially launched at COP16](https://www.biodiversitystandard.org/2024/11/28/november-2024-newsletter/)**
+
+**3. [Improving access to undergraduate research using digitized natural history collections course-based research experiences](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.70038)**
+
+**4. [Achieving higher standards in species distribution modeling by leveraging the diversity of available software](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07346)**
+
+**5. [A geospatial dataset of lichen key attributes in the Earth’s three poles](https://www.nature.com/articles/s41597-024-04072-8)**
+
+**6. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
+
+**7. [Avian communities of betel nut plantation and secondary forest in Taiwan (GBIF dataset)](https://www.gbif.org/dataset/6ef6360c-c904-4eab-87fe-7bd234cb5c42)**
+
 ## October
 ### Science and Research(Recent journal articles with GBIF data use)
 **1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (_Bulbophyllum odoratissimum_) and its main phorophyte (_Pistacia weinmannifolia_)](https://www.nature.com/articles/s41598-024-73248-4)**
@@ -139,85 +218,6 @@ And thanks to
 
 **Arman Pili**, University of Potsda
 
-
-## November
-### Science and Research(Recent journal articles with GBIF data use)
-**1.[Study finds most Asian countries are far behind biodiversity targets for protected areas](https://www.ox.ac.uk/news/2022-11-29-study-finds-most-asian-countries-are-far-behind-biodiversity-targets-protected-areas)**
-
-**2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
-
-**3.[New Data on Distribution of Pleurotus abieticola (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
-
-**4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
-
-
-**5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (Syrmaticus reevesii) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
-
-
-**6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in Scolopendra in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
-
-
-**7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (Osmanthus fragrans) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
-
-
-**8.[Changes in Distribution Ranges of Abies Species Dominating in the Forests of Northeast Asia Since the Last Glacial Maximum](https://onlinelibrary.wiley.com/doi/10.1111/jbi.15057)**
-
-**9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic Changnienia amoena (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
-
-**10.[Accelerated succession in Himalayan alpine treelines under climatic warming](https://www.nature.com/articles/s41477-024-01855-0)**
-
-
-### Policy and Partnerships
-
-**1. [What’s next for ASEAN post COP 16?](https://www.aseanbiodiversity.org/news-events-jobs/whats-next-for-asean-post-cop-16/)**
-
-**2. [Global OECMs Practice: Insights from China and International Case Studies Contribute to Common Pathways for Definition](https://iucn.org/blog/202411/global-oecms-practice-insights-china-and-international-case-studies-contribute-common-1)**
-
-**3. [Alipay Ant Forest and IUCN Red List join forces to increase public awareness on biodiversity and conservation](https://iucn.org/press-release/202411/alipay-ant-forest-and-iucn-red-list-join-forces-increase-public-awareness)**
-
-**4. [Over 40% of coral species face extinction – IUCN Red List](https://iucn.org/press-release/202411/over-40-coral-species-face-extinction-iucn-red-list)**
-
-**5. [COP 16 Decisions Reflection: How It Matters for the SEA Region and Beyond](https://www.greenpeace.org/southeastasia/story/66533/cop-16-decisions-reflection-how-it-matters-for-the-sea-region-and-beyond/)**
-
-**6. [Inside Japan's 100-year project to monitor its deteriorating biodiversity](https://www.japantimes.co.jp/environment/2024/11/02/wildlife/japan-ecosystem-biodiversity-loss/)**
-
-**7. [Partnership for ASEAN youth empowerment forged at UN Biodiversity Conference](https://www.aseanbiodiversity.org/news-events-jobs/partnership-for-asean-youth-empowerment-forged-at-un-biodiversity-conference/)**
-
-**8. [Traditional medicine and biodiversity highlighted at COP16](https://www.who.int/news/item/07-11-2024-cop16-connects-biodiversity-and-health-with-traditional-medicine-as-a-bridge)**
-
-**9. [Asia-Pacific Faces Biodiversity Crisis Amid Conservation Drive](https://evrimagaci.org/tpg/asiapacific-faces-biodiversity-crisis-amid-conservation-drive-61313)**
-
-### Community and Capacity
-
-
-**1. [PRF and ACB to Work Together for ASEAN ENMAPS Initiative](https://www.pemsea.org/resources/news/prf-and-acb-work-together-asean-enmaps-initiative)**
-
-**2. [Call for proposals: 2025 to 2026 Conservation Fund and Hong Kong Biodiversity Conservation Fund](https://www.opcf.org.hk/en/conservation-research/research-funding/funding-application)**
-
-**3. [ACB showcases marine conservation leadership at the East Asian Seas Congress 2024](https://www.aseanbiodiversity.org/news-events-jobs/acb-showcases-marine-conservation-leadership-at-the-east-asian-seas-congress-2024/)**
-
-**4. [Global Panda Partners 2024 conference opens in SW China's Chengdu](https://english.news.cn/asiapacific/20241127/a97aab5e681e423cb0221ff2f03807b3/c.html)**
-
-**5. [Xi'an solar company launches initiative for biodiversity conservation in China](https://govt.chinadaily.com.cn/s/202411/20/WS6740455c498eec7e1f728369/xian-solar-company-launches-initiative-for-biodiversity-conservation.html)**
-
-**6. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
-
-### Infrastructure and data products(Data newly published on GBIF or other repository)
-
-
-**1. [FAO launches inclusive digital tools to support global efforts on biodiversity and ecosystem restoration](https://www.fao.org/ecosystem-restoration-monitoring/news/news-detail/fao-launches-inclusive-digital-tools/en)**
-
-**2. [The Global Biodiversity Standard officially launched at COP16](https://www.biodiversitystandard.org/2024/11/28/november-2024-newsletter/)**
-
-**3. [Improving access to undergraduate research using digitized natural history collections course-based research experiences](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.70038)**
-
-**4. [Achieving higher standards in species distribution modeling by leveraging the diversity of available software](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07346)**
-
-**5. [A geospatial dataset of lichen key attributes in the Earth’s three poles](https://www.nature.com/articles/s41597-024-04072-8)**
-
-**6. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
-
-**7. [Avian communities of betel nut plantation and secondary forest in Taiwan (GBIF dataset)](https://www.gbif.org/dataset/6ef6360c-c904-4eab-87fe-7bd234cb5c42)**
 
 
 
