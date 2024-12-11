@@ -69,7 +69,7 @@ The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on en
 
 **4. [Achieving higher standards in species distribution modeling by leveraging the diversity of available software](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07346)**
 
-**65. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
+**5. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
 
 **6. [Avian communities of betel nut plantation and secondary forest in Taiwan (GBIF dataset)](https://www.gbif.org/dataset/6ef6360c-c904-4eab-87fe-7bd234cb5c42)**
 
