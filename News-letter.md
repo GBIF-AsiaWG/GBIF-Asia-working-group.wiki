@@ -9,7 +9,6 @@
 
 **4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
 
-
 **5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (Syrmaticus reevesii) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
 
 
@@ -32,7 +31,7 @@
 
 **2. [Global OECMs Practice: Insights from China and International Case Studies Contribute to Common Pathways for Definition](https://iucn.org/blog/202411/global-oecms-practice-insights-china-and-international-case-studies-contribute-common-1)**
 
-**3. [Alipay Ant Forest and IUCN Red List join forces to increase public awareness on biodiversity and conservation](https://iucn.org/press-release/202411/alipay-ant-forest-and-iucn-red-list-join-forces-increase-public-awareness)**
+**3. Deleted!! [Alipay Ant Forest and IUCN Red List join forces to increase public awareness on biodiversity and conservation](https://iucn.org/press-release/202411/alipay-ant-forest-and-iucn-red-list-join-forces-increase-public-awareness)**
 
 **4. [Over 40% of coral species face extinction – IUCN Red List](https://iucn.org/press-release/202411/over-40-coral-species-face-extinction-iucn-red-list)**
 
@@ -40,11 +39,11 @@
 
 **6. [Inside Japan's 100-year project to monitor its deteriorating biodiversity](https://www.japantimes.co.jp/environment/2024/11/02/wildlife/japan-ecosystem-biodiversity-loss/)**
 
-**7. [Partnership for ASEAN youth empowerment forged at UN Biodiversity Conference](https://www.aseanbiodiversity.org/news-events-jobs/partnership-for-asean-youth-empowerment-forged-at-un-biodiversity-conference/)**
+**7. Deleted!! [Partnership for ASEAN youth empowerment forged at UN Biodiversity Conference](https://www.aseanbiodiversity.org/news-events-jobs/partnership-for-asean-youth-empowerment-forged-at-un-biodiversity-conference/)**
 
 **8. [Traditional medicine and biodiversity highlighted at COP16](https://www.who.int/news/item/07-11-2024-cop16-connects-biodiversity-and-health-with-traditional-medicine-as-a-bridge)**
 
-**9. [Asia-Pacific Faces Biodiversity Crisis Amid Conservation Drive](https://evrimagaci.org/tpg/asiapacific-faces-biodiversity-crisis-amid-conservation-drive-61313)**
+**9. Deleted!![Asia-Pacific Faces Biodiversity Crisis Amid Conservation Drive](https://evrimagaci.org/tpg/asiapacific-faces-biodiversity-crisis-amid-conservation-drive-61313)**
 
 ### Community and Capacity
 
@@ -61,6 +60,9 @@
 
 **6. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
 
+**7.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
+The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually.
+
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 
 
@@ -72,11 +74,14 @@
 
 **4. [Achieving higher standards in species distribution modeling by leveraging the diversity of available software](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07346)**
 
-**5. [A geospatial dataset of lichen key attributes in the Earth’s three poles](https://www.nature.com/articles/s41597-024-04072-8)**
+**5. Deleted!! [A geospatial dataset of lichen key attributes in the Earth’s three poles](https://www.nature.com/articles/s41597-024-04072-8)**
 
 **6. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
 
 **7. [Avian communities of betel nut plantation and secondary forest in Taiwan (GBIF dataset)](https://www.gbif.org/dataset/6ef6360c-c904-4eab-87fe-7bd234cb5c42)**
+
+**8.[TaiBIF volunteer developed an AI chatbot, Digital GBIFer](https://www.gbif.org/news/6aw2VFiEHYlqb48w86uKSf/chatipt-system-wins-the-2024-ebbe-nielsen-challenge)**
+Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won the Ebbe Nielsen Challenge 3rd Prize: This tool bridges language gaps, retrieves expert guidance from available documentation, and simplifies both the preparation and use of Darwin Core-formatted data. The chatbot detects the user's language from their input, retrieving and providing technical information in their preferred language. By reducing barriers to entry for non-English speakers, CoreTech Assistant closes a gap in the sharing and use of biodiversity information, especially users in the countries of Asia.
 
 ## October
 ### Science and Research(Recent journal articles with GBIF data use)
