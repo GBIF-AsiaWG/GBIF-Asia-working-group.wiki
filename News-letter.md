@@ -41,20 +41,21 @@
 
 ### Community and Capacity
 
-
-**1. [PRF and ACB to Work Together for ASEAN ENMAPS Initiative](https://www.pemsea.org/resources/news/prf-and-acb-work-together-asean-enmaps-initiative)**
+**1. [Call for proposals for 2025 Capacity Enhancement Support Programme](https://www.gbif.org/news/1ehSrAN20UAGOEAgfINr5E/call-for-proposals-for-2025-capacity-enhancement-support-programme)**
 
 **2. [Call for proposals: 2025 to 2026 Conservation Fund and Hong Kong Biodiversity Conservation Fund](https://www.opcf.org.hk/en/conservation-research/research-funding/funding-application)**
 
-**3. [ACB showcases marine conservation leadership at the East Asian Seas Congress 2024](https://www.aseanbiodiversity.org/news-events-jobs/acb-showcases-marine-conservation-leadership-at-the-east-asian-seas-congress-2024/)**
+**3. [PRF and ACB to Work Together for ASEAN ENMAPS Initiative](https://www.pemsea.org/resources/news/prf-and-acb-work-together-asean-enmaps-initiative)**
 
-**4. [Global Panda Partners 2024 conference opens in SW China's Chengdu](https://english.news.cn/asiapacific/20241127/a97aab5e681e423cb0221ff2f03807b3/c.html)**
+**4. [ACB showcases marine conservation leadership at the East Asian Seas Congress 2024](https://www.aseanbiodiversity.org/news-events-jobs/acb-showcases-marine-conservation-leadership-at-the-east-asian-seas-congress-2024/)**
 
-**5. [Xi'an solar company launches initiative for biodiversity conservation in China](https://govt.chinadaily.com.cn/s/202411/20/WS6740455c498eec7e1f728369/xian-solar-company-launches-initiative-for-biodiversity-conservation.html)**
+**5. [Global Panda Partners 2024 conference opens in SW China's Chengdu](https://english.news.cn/asiapacific/20241127/a97aab5e681e423cb0221ff2f03807b3/c.html)**
 
-**6. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
+**6. [Xi'an solar company launches initiative for biodiversity conservation in China](https://govt.chinadaily.com.cn/s/202411/20/WS6740455c498eec7e1f728369/xian-solar-company-launches-initiative-for-biodiversity-conservation.html)**
 
-**7.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
+**7. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
+
+**8.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
 
 The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually.
 
