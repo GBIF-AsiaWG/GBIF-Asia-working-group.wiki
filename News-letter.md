@@ -3,7 +3,6 @@
 - [2024](#2024)
   - [November](#November)
   - [October](#October)
-- [How to Join](#how-to-join)
 
 
 # 2024
@@ -252,7 +251,7 @@ And thanks to
 
 
 ***
-## How to join GBIF Asia Working Group
+## GBIF Asia Working Group
 
 
 
