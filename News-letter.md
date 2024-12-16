@@ -1,3 +1,11 @@
+## Table of Contents
+
+- [2024](#2024)
+  - [November](#November)
+  - [October](#October)
+- [How to Join](#how-to-join)
+
+
 # 2024
 ## November
 ### Science and Research (Recent journal articles with GBIF data use)
@@ -220,9 +228,6 @@ This dataset from Phong Nha-Ke Bang National Park, Vietnam, documents biodiversi
 
 This is the result of bioblitz conducted by Seongnam City at Namhansanseong Fortress.  Plants, insects, amphibians reptiles, mushrooms, birds and benthic macroinvertebrates were examined.  The Seongnam Bioblitz records were shared through the citizen science platform ‘NATURING’. (edited by Qianruo Wan) 
 
-
-***
-## GBIF Asia Working Group
 Provided by 
 
 **Zheping Xu**, GBIF Asia Nodes representative
@@ -246,7 +251,8 @@ And thanks to
 **Arman Pili**, University of Potsda
 
 
-
+***
+## How to join GBIF Asia Working Group
 
 
 
