@@ -43,21 +43,35 @@
 
 **1. [Call for proposals for 2025 Capacity Enhancement Support Programme](https://www.gbif.org/news/1ehSrAN20UAGOEAgfINr5E/call-for-proposals-for-2025-capacity-enhancement-support-programme)**
 
+According to the GBIF Capacity Development Framework, GBIF invites existing participants to submit concept notes addressing specific capacity needs and that aligned with one or more priority areas in the GBIF Work Programme 2025. This call funds under Capacity Enhancement Support Programme (CESP). The proposals should be submitted through the GBIF Grants Portal by 4 February 2025, 23:59 CET (UTC +1). (edited by Qianruo Wan)
+
 **2. [Call for proposals: 2025 to 2026 Conservation Fund and Hong Kong Biodiversity Conservation Fund](https://www.opcf.org.hk/en/conservation-research/research-funding/funding-application)**
+
+2025 to 2026 Conservation Fund is seeking proposals for regular (1-2 years) or long-term (3-5 years) projects focused on the conservation of threatened wildlife in Asia, with measurable conservation outcomes. The application deadline is January 31st, 2025, at 12:00 GMT (UTC +8). The Hong Kong Biodiversity Conservation Fund is inviting proposals concentrate on the Hong Kong’s local habitats and biodiversity conservation, with an emphasis on collaboration and education initiatives. The deadline for the application is February 28th, 2025, at 12:00 GMT (UTC +8). (edited by Qianruo Wan and Meiling)
 
 **3. [PRF and ACB to Work Together for ASEAN ENMAPS Initiative](https://www.pemsea.org/resources/news/prf-and-acb-work-together-asean-enmaps-initiative)**
 
+The Partnerships in Environmental Management for the Seas of East Asia Resource Facility (PRF) and ASEAN Centre for Biodiversity (ACB) held a partnership announcement on November 7th at the East Asian Seas (EAS) Congress. The two are dedicated to implementing of Effectively Managing Networks of Marine Protected Areas in Large Marine Ecosystems in the ASEAN Region (ASEAN ENMAPS), which works on the effective management of Southeast Asia’s rich and diverse marine ecosystems. (edited by Qianruo Wan)
+
 **4. [ACB showcases marine conservation leadership at the East Asian Seas Congress 2024](https://www.aseanbiodiversity.org/news-events-jobs/acb-showcases-marine-conservation-leadership-at-the-east-asian-seas-congress-2024/)**
+
+The ASEAN Centre for Biodiversity (ACB) with its representatives held the East Asian Seas (EAS) Congress from 6 to 8 November, 2024. ACB’s marine conservation project, tittled “Effectively Managing Networks of Marine Protected Areas in Large Marine Ecosystems in the ASEAN Region” (ASEAN ENMAPS) was showcased. The project aims to construct marine protected areas (MPAs) networks thereby ensure the safeguarding of marine biodiversity within the context of fisheries sustainability. (edited by Qianruo Wan)
 
 **5. [Global Panda Partners 2024 conference opens in SW China's Chengdu](https://english.news.cn/asiapacific/20241127/a97aab5e681e423cb0221ff2f03807b3/c.html)**
 
+Global Panda Partners 2024 conference was successfully held in Chengdu, Sichuan Province, China on Tuesday, November 26, 2024, with the theme "Harmonious Coexistence Between Man and Nature”. (edited by Qianruo Wan)
+
 **6. [Xi'an solar company launches initiative for biodiversity conservation in China](https://govt.chinadaily.com.cn/s/202411/20/WS6740455c498eec7e1f728369/xian-solar-company-launches-initiative-for-biodiversity-conservation.html)**
+
+LONGi Green Energy Technology, a leading solar technology from Xi'an, China, unveiled an initiative on global renewable energy application, and advocated cooperation in biodiversity conservation, at the 29th United Nations Climate Change Conference (COP29) , held in Baku, the capital of Azerbaijan from November 11 to 22, 2024, an effort that was highly praised by the deputy director of IUCN. (edited by Qianruo Wan)
 
 **7. [The Third International Symposium of Mapping Asia Plants Successfully Convenes](http://english.ib.cas.cn/News/Events/202411/t20241129_892748.html)**
 
+The Third International Symposium of Mapping Asia Plants was held at the Institute of Botany, Chinese Academy of Sciences (IB-CAS) on November 25-26, 2024. Focusing on issues such as the current status of Asian plants, their distribution patterns, the compilation of regional floras, the digitalization of plant information, and the conservation of threatened plants, this symposium proposed prospects for future plant diversity research and promoted cooperation and the in-depth study of Asian plant diversity. (edited by Qianruo Wan and Meiling)
+
 **8.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
 
-The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually.
+The 2024 TaiBIF workshop, held over three days at Academia Sinica, was focused on enhancing skills related to biodiversity data sharing and publishing. Participants from diverse backgrounds were trained in data cleaning, mobilizition and utiliazation through basic to advanced courses. The hands-on training included OpenRefine, the TaiBIF open data toolkit (ODT), and instructions on publishing data via the IPT. The event also emphasized the importance of community building through volunteer training and is set to become an annual occurrence. (edited by Qianruo Wan and Meiling)
 
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 
@@ -77,6 +91,19 @@ The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on en
 **7.[TaiBIF volunteer developed an AI chatbot, Digital GBIFer](https://www.gbif.org/news/6aw2VFiEHYlqb48w86uKSf/chatipt-system-wins-the-2024-ebbe-nielsen-challenge)**
 
 Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won the Ebbe Nielsen Challenge 3rd Prize: This tool bridges language gaps, retrieves expert guidance from available documentation, and simplifies both the preparation and use of Darwin Core-formatted data. The chatbot detects the user's language from their input, retrieving and providing technical information in their preferred language. By reducing barriers to entry for non-English speakers, CoreTech Assistant closes a gap in the sharing and use of biodiversity information, especially users in the countries of Asia.
+
+
+Provided by 
+
+**Zheping Xu**, GBIF Asia Nodes representative
+
+**Meiling Piao** , GBIF CAS node staff
+
+**Linda Wong** , China Biodiversity Conservation and Green Development Foundation
+
+**Qianruo Wan** , Beijing Normal University
+
+And thanks to
 
 ## October
 ### Science and Research(Recent journal articles with GBIF data use)
@@ -140,7 +167,7 @@ Current trends suggest most Asian countries are unlikely to meet future biodiver
 ### Community and Capacity
 **1.[Pakistan gears up for Green Growth: Finalising the National Bamboo Strategy](https://iucn.org/story/202410/pakistan-gears-green-growth-finalising-national-bamboo-strategy)**
 
-The Ministry of Climate Change and Environmental Coordination (MoCC&EC) and Government of Pakistan collaborated with International Network on Bamboo and Rattan (INBAR) and IUCN (International Union for Conservation of Nature), finalising Pakistan's National Bamboo Strategy through two-day national validation workshop. This strategy promotes addressing climate challenges and contributes to sustainable management and economic diversification as part of Pakistan’s broader goals. (edited by Qianruo Wan)
+The Ministry of Climate Change and Environmental Coordination (MoCC&EC) and Government of Pakistan collaborated with International Network on Bamboo and Rattan (INBAR) and IUCN (International Union for Conservation of Nature), finalising Pakistan's National Bamboo Strategy through two-day national validation workshop. This strategy promotes addressing climate challenges and contributes to sustainable management and economic diversification as part of Pakistan’s broader goals. (edited by Qianruo Wan) 
 
 **2.[Strengthening conservation voices: Over 20 CSOs enhance communications skills at IUCN-CEPF workshop in Cambodia](https://iucn.org/story/202410/strengthening-conservation-voices-over-20-csos-enhance-communications-skills-iucn-cepf)**
 
