@@ -19,10 +19,12 @@
 ### Location
 - Virtual Meeting via Zoom
 
+### Agenda
+
 
 ### Minutes
 
-####  🌟 I. GBIF Strategic Framework 2023-2027 and Ongoing Projects
+ 🌟 I. GBIF Strategic Framework 2023-2027 and Ongoing Projects
 **Facilitated by:** Dr. Xu Zheping
 - **Focus Areas:**
   - Science and Research
@@ -35,8 +37,10 @@
   - Participation in International Meetings
 - **Looking Ahead:** Possibility of hosting a regional meeting in 2025.
 ---
-#### 🚀 II. WG Report
-#### a) Science and Research WG
+ 🚀 II. WG Report
+
+ a) Science and Research WG
+
 **Topic:** Building genus level distribution for flowering plants
 
 **Presenter:** Dr. Xiaoting Xu (Sichuan University, China)
@@ -46,7 +50,9 @@
   - Geographic Units
 - **Challenges:** Combining data with different spatial resolutions and the need for a standardized geographic unit.
 - **Outcome:** Final distribution obtained by standardizing taxonomic names and removing introduced data.
-#### b) Community and Capacity WG
+
+ b) Community and Capacity WG
+
 **Topic:** How to make a regional GBIF newsletter
 
 **Presenter:** Dr. Meiling Piao (Institute of Botany, Chinese Academy of Sciences)
@@ -55,7 +61,9 @@
   - Volunteer translation and summarization
   - Final version uploaded to the group's website.
 - **Call to Action:** Contributions from all members are welcome!
-#### c) Infrastructure and Data Products WG
+
+ c) Infrastructure and Data Products WG
+
 **Topic:** Local Registry of Scientific Collections in Plant Science, a GBIF GRSciColl-like project in China
 
 **Presenter:** Dr. Huiyuan Liu (Institute of Botany, Chinese Academy of Sciences)
@@ -68,14 +76,14 @@
   - Chinese Herbarium Registration System established in 2020
 - **Next Steps:** Focus on the current status of herbaria data and confirm the preservation status of specimens.
 ---
-#### 💬 III. Discussion
+ 💬 III. Discussion
 - **GBIF Data & Herbarium Updates:** Challenges and a proposed case study record in Asia for GBIF data and open science.
 - **Newsletter Plan:** Detailed plan proposed by Xu, with encouragement for each subgroup to establish their objectives.
 - **Group Objectives:** Shared by Arman and Dr. Mishkat Ullah.
 - **Database Sharing:** Pakistan Museum of Natural History database to be shared with Xu.
 - **Herbarium Connection:** Experience of connecting GBIF data to the Vietnamese herbarium to be shared by Võ.
 ---
-#### 📝 IV. Next Steps
+ 📝 IV. Next Steps
 - **Newsletter Initiative:** Outlining the process for participation and sharing.
 - **Expert Presentations:** Establishing a protocol for warm-up presentations at each group meeting.
 - **Regional Plans:** Each group to develop plans in line with the GBIF Strategic Framework.
