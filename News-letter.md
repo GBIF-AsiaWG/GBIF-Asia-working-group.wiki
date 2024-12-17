@@ -211,7 +211,7 @@ Look forward to meeting with you in China.
 
 This ecological monitoring data includes 13 wetlands and parks, such as Shezidao Wetland, Daotou Park, and Sheliu Wetland. The survey includes all vertebrates, and invertebrates include butterflies from the order Lepidoptera in the class Insecta, as well as all members of the order Odonata. (edited by Meiling)
 
-**2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Korea, Republic of](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
+**2.[2023 Ewha Womans University Natural History Museum Marine Life Resources in Republic of Korea](https://www.gbif.org/dataset/e9ae6411-2e60-458a-bfc2-f220f660fd33)(GBIF dataset, 750 records, published on October 28, 2024)**
 
 This dataset monitoring marine species in Korea includes 750 occurrences, encompassing Mollusca, Porifera, and Arthropoda, recorded between 1954 and 2021. (edited by Qianruo Wan and Meiling)
 
