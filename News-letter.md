@@ -78,7 +78,7 @@ The Third International Symposium of Mapping Asia Plants was held at the Institu
 
 **8.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
 
-The 2024 TaiBIF workshop, held over three days at Academia Sinica, was focused on enhancing skills related to biodiversity data sharing and publishing. Participants from diverse backgrounds were trained in data cleaning, mobilizition and utiliazation through basic to advanced courses. The hands-on training included OpenRefine, the TaiBIF open data toolkit (ODT), and instructions on publishing data via the IPT. The event also emphasized the importance of community building through volunteer training and is set to become an annual occurrence. (edited by Qianruo Wan and Meiling)
+The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually.(edited by TaiBIF)
 
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 
@@ -97,10 +97,10 @@ The 2024 TaiBIF workshop, held over three days at Academia Sinica, was focused o
 
 **7.[TaiBIF volunteer developed an AI chatbot, Digital GBIFer](https://www.gbif.org/news/6aw2VFiEHYlqb48w86uKSf/chatipt-system-wins-the-2024-ebbe-nielsen-challenge)**
 
-Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won the Ebbe Nielsen Challenge 3rd Prize: This tool bridges language gaps, retrieves expert guidance from available documentation, and simplifies both the preparation and use of Darwin Core-formatted data. The chatbot detects the user's language from their input, retrieving and providing technical information in their preferred language. By reducing barriers to entry for non-English speakers, CoreTech Assistant closes a gap in the sharing and use of biodiversity information, especially users in the countries of Asia.
+Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won the Ebbe Nielsen Challenge 3rd Prize: This tool bridges language gaps, retrieves expert guidance from available documentation, and simplifies both the preparation and use of Darwin Core-formatted data. The chatbot detects the user's language from their input, retrieving and providing technical information in their preferred language. By reducing barriers to entry for non-English speakers, CoreTech Assistant closes a gap in the sharing and use of biodiversity information, especially users in the countries of Asia. (edited by TaiBIF)
 
 
-Provided by 
+**November 2024 news provided by**
 
 **Zheping Xu**, GBIF Asia Nodes representative
 
@@ -227,7 +227,7 @@ This dataset from Phong Nha-Ke Bang National Park, Vietnam, documents biodiversi
 
 This is the result of bioblitz conducted by Seongnam City at Namhansanseong Fortress.  Plants, insects, amphibians reptiles, mushrooms, birds and benthic macroinvertebrates were examined.  The Seongnam Bioblitz records were shared through the citizen science platform ‘NATURING’. (edited by Qianruo Wan) 
 
-Provided by 
+**October 2024 news provided by**
 
 **Zheping Xu**, GBIF Asia Nodes representative
 
