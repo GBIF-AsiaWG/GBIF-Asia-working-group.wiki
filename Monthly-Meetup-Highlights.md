@@ -39,42 +39,28 @@ agenda
 ---
  🚀 II. WG Report
 
- a) Science and Research WG
+a) Science and Research WG
 
 **Topic:** Building genus level distribution for flowering plants
 
 **Presenter:** Dr. Xiaoting Xu (Sichuan University, China)
-- **Decade-long Compilation:**
-  - Coordinates Data
-  - Range Maps
-  - Geographic Units
-- **Challenges:** Combining data with different spatial resolutions and the need for a standardized geographic unit.
-- **Outcome:** Final distribution obtained by standardizing taxonomic names and removing introduced data.
+-  Introduced a global distribution map of flowering plants, which was compiled over a decade. The data was classified into three types: coordinates data, range maps, and geographic units. Also discussed the challenges of combining data with different spatial resolutions and the need for a standardized geographic unit. The final distribution was obtained by standardizing taxonomic names and removing introduced data
 
- b) Community and Capacity WG
+b) Community and Capacity WG
 
 **Topic:** How to make a regional GBIF newsletter
 
 **Presenter:** Dr. Meiling Piao (Institute of Botany, Chinese Academy of Sciences)
-- **Newsletter Process:**
-  - Compilation from various sources
-  - Volunteer translation and summarization
-  - Final version uploaded to the group's website.
-- **Call to Action:** Contributions from all members are welcome!
+
+- Outlined the process for the Gbif Asia working group's monthly newsletter. Showed the workflow and explained that the newsletter is compiled from various sources, with volunteers translating and summarizing the articles. The final version is then uploaded to the group's website. and emphasizing the call for contributions from all members. 
 
  c) Infrastructure and Data Products WG
 
 **Topic:** Local Registry of Scientific Collections in Plant Science, a GBIF GRSciColl-like project in China
 
 **Presenter:** Dr. Huiyuan Liu (Institute of Botany, Chinese Academy of Sciences)
-- **China's Biodiversity:**
-  - Over 40,000 species
-  - 371 herbaria with 22 million plant specimens
-- **Registry Highlights:**
-  - Index Herbarium
-  - Global Registry of Scientific Collections
-  - Chinese Herbarium Registration System established in 2020
-- **Next Steps:** Focus on the current status of herbaria data and confirm the preservation status of specimens.
+
+-  Highlighted China's rich biodiversity and collection resources, with over 40,000 species and 371 herbaria with 22 million plant specimens. Also discussed the Index Herbarium and the Global Registry of Scientific Collections, and shared the experience and achievements in the construction of the second edition of the Index Herbarium of China. She mentioned the establishment of the Chinese Herbarium Registration System in 2020 and the nationwide survey of Specimen Preservation Institution conducted this year. The next steps include focusing on the current status of herbaria data and confirming the preservation status of specimens in these institutions.
 ---
  💬 III. Discussion
 - **GBIF Data & Herbarium Updates:** Challenges and a proposed case study record in Asia for GBIF data and open science.
