@@ -73,13 +73,16 @@ b) Community and Capacity WG
 - **Regional Plans:** Each group to develop plans in line with the GBIF Strategic Framework.
 - **Case Study Report:** Collaborative authoring for Asia, focusing on GBIF data in Open Sciences and its contribution to SDGs.
 ---
-**Meeting Adjourned:** With thanks from Xu and well wishes for all participants.
 
 
 ## November 2024 Meeting
 
 ### Date 
 - November 10, 2024
+
+### ZOOM
+- Recording: https://us06web.zoom.us/rec/share/m76OBMblKnRuxiDQaCRY-8tuWdEfBVSlJCDr35G4UXdF4aks6A0daVzYJbV7vqPM.3GtYuIlYqFf1byWv
+- Password: e=X6!MqH
 
 ### Agenda
 - Welcome and introductions
