@@ -10,7 +10,10 @@
 ### Science and Research (Recent journal articles with GBIF data use)
 **1.[Study finds most Asian countries are far behind biodiversity targets for protected areas](https://www.ox.ac.uk/news/2022-11-29-study-finds-most-asian-countries-are-far-behind-biodiversity-targets-protected-areas)**
 
+New research reveals that Asia has fallen far behind in meeting global biodiversity targets, with only 13.2% of its land designated as protected by 2020—well below the global goal of 17%. Without significant intervention, Asia is projected to miss the 2030 target of 30% protected land by a wide margin. The study highlights key challenges, including habitat loss driven by rapid population growth, and offers actionable strategies, such as transboundary conservation and restoring degraded landscapes, to reverse the trend.
 **2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
+
+A groundbreaking study unveiled the diverse plant species distribution along the elevation gradient in the remote Pangi region of the Western Himalaya. Researchers identified 771 plant species, revealing a peak in species richness at mid-elevations (2,400–3,300m). Native species dominated higher altitudes, while human activities and elevation negatively impacted overall species richness. Insights into species composition across different zones highlight the region’s ecological uniqueness, offering critical data for conservation strategies.
 
 **3.[New Data on Distribution of Pleurotus abieticola (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
 
