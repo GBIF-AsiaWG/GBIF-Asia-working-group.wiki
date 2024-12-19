@@ -184,7 +184,7 @@ This study examines the effects of climate change on the medicinal orchid _Bulbo
 
 This study investigated the genetic diversity and population structure of four threatened _Calamus_ species in India, revealing significant genetic bottlenecks and deviations from Hardy-Weinberg equilibrium, indicating population decline. The research emphasized the need for targeted in-situ and ex-situ conservation strategies, including protecting genetically unique populations and addressing skewed sex ratios. Notably, the study also predicts predicted optimal ecological niches for _C. brandisii_ using MAXENT modeling. (edited by Linda)
 
-**Data referenced in work** `DOI: 10.1007/s11295-024-01671-9`
+**Occurrence data from GBIF`
 
 **3.[The influence of climate change on the potential distribution of _Ageratum conyzoides_ in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
 
@@ -195,6 +195,8 @@ This study investigated the potential distribution of the invasive plant _Agerat
 **4.[Modeling the Current and Future Distribution of _Indianthus virgatus_ (Roxb.) Suksathan & Borchs.: A Monotypic Plant Endemic to the Western Ghats-Sri Lanka Biodiversity Hotspot](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70489)**
 
 This study used MaxEnt and Wallace Ecological Modeling tools to predict the distribution of _Indianthus virgatus_, an endemic plant of the Western Ghats and Sri Lanka, under current and future climate scenarios. The results showed excellent model performance (AUC: 0.958 and 0.93) and predicted significant habitat loss, particularly under the RCP85 scenario. The species thar are facing reduced habitat suitability underscore the urgent need for conservation actions. (edited by Linda)
+
+` A few other online herbarium databases and digital repositories, including the Global Biodiversity Information Facility GBIF (https://www.gbif.org/citation-guidelines)`
 
 **5.[Comparison of GARP and MaxEnt in Modeling Current and Future Geographic Distribution of _Ceracris nigricornis_ Walker (Acrididae, Orthoptera) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70439)**
 
