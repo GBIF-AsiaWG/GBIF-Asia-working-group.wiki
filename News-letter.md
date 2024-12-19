@@ -46,17 +46,19 @@ This study uncovered the intriguing relationship between precipitation patterns 
 
 A study explored the global potential distribution of Sweet Osmanthus (_Osmanthus fragrans_) under current and future climate scenarios using the MaxEnt model. Results revealed the species’ preference for warm, humid climates and highlight significant environmental factors affecting its distribution. Climate change is projected to shrink suitable habitats, shifting them southeastward. The findings provide valuable insights for conserving wild resources and developing climate-resilient varieties of this iconic landscaping tree. (edited by Linda)
 
-`Occurrence records of O. fragrans were collected from the Global Biodiversity Information Facility (GBIF, http://www.gbif.org/)`
+`Occurrence records of _O. fragrans_ were collected from the Global Biodiversity Information Facility (GBIF, http://www.gbif.org/)`
 
 **8.[Changes in Distribution Ranges of Abies Species Dominating in the Forests of Northeast Asia Since the Last Glacial Maximum](https://onlinelibrary.wiley.com/doi/10.1111/jbi.15057)**
 
 This study revealed how climate changes since the Last Glacial Maximum have shaped the distribution of _Abies_ species in Northeast Asia. Using advanced climate models, researchers showed that past climatic oscillations led to significant shifts in the ranges of boreal and temperate firs. The findings highlight contrasting responses among species and project further changes under future global warming scenarios, urging adaptive forest conservation strategies. (edited by Linda)
 
-`Sourced presence points data for A. holophylla, A. nephrolepis and A. sachalinensis from the Global Biodiversity Information Facility (GBIF.org ,2024)`
+`Sourced presence points data for_ A. holophylla_, _A. nephrolepis_ and _A. sachalinensis_ from the Global Biodiversity Information Facility (GBIF.org ,2024)`
 
 **9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic _Changnienia amoena_ (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
 
 This study investigated the impact of climate change on the distribution of the endangered and endemic orchid _Changnienia amoena_ in China using ensemble modeling and gap analysis. The findings revealed significant habitat loss and fragmentation under future climate scenarios, with only a small fraction of its suitable areas currently under protection. By leveraging GBIF data for environmental variables, the research underscored the urgent need for expanded conservation efforts. This analysis provides crucial insights into orchid conservation under climate change, guiding strategies for safeguarding China's unique biodiversity.  (edited by Linda) 
+
+`Information through the Global Biodiversity Information Facility (GBIF, https://www.gbif.org/, last accessed on 16 January, 2024).`
 
 **10.[Accelerated succession in Himalayan alpine treelines under climatic warming](https://www.nature.com/articles/s41477-024-01855-0)**
 
