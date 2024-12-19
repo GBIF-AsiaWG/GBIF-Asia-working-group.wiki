@@ -18,7 +18,7 @@ A groundbreaking study unveiled the diverse plant species distribution along the
 
 **3.[New Data on Distribution of _Pleurotus abieticola_ (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
 
-This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda) `REFERENCE:GBIF Occurrence Download, 2023. https://www.gbif.org/ ru/species/2526471. Accessed April 4, 2023.`
+This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda) `REFERENCE: GBIF Occurrence Download, 2023. https://www.gbif.org/ ru/species/2526471. Accessed April 4, 2023.`
 
 **4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
 
@@ -26,7 +26,7 @@ This study explored the genomic evolution of the critically endangered tree _Pel
 
 **5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (_Syrmaticus reevesii_) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
 
-This study examined how land use changes and climate change are accelerating habitat loss for the endangered Reeves's pheasant (_Syrmaticus reevesii_) in China. Using habitat suitability models and ecological corridor analysis, the authors predicted significant habitat fragmentation by 2050, with the pheasant’s habitat shrinking by nearly 90%. The research highlights the urgent need for habitat restoration, the creation of ecological corridors, and stronger governmental cooperation to protect this species from further decline. (edited by Linda)
+This study examined how land use changes and climate change are accelerating habitat loss for the endangered Reeves's pheasant (_Syrmaticus reevesii_) in China. Using habitat suitability models and ecological corridor analysis, the authors predicted significant habitat fragmentation by 2050, with the pheasant’s habitat shrinking by nearly 90%. The research highlights the urgent need for habitat restoration, the creation of ecological corridors, and stronger governmental cooperation to protect this species from further decline. (edited by Linda)` Therefore, we acquired occurrence data for Reeves's pheasant in China from the 19th century through the GBIF (https://www.gbif.org/).`
 
 **6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in _Scolopendra_ in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
 
