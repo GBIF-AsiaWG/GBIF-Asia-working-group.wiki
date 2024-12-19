@@ -131,27 +131,27 @@ The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on en
 
 **1. [FAO launches inclusive digital tools to support global efforts on biodiversity and ecosystem restoration](https://www.fao.org/ecosystem-restoration-monitoring/news/news-detail/fao-launches-inclusive-digital-tools/en)**
 
-The Food and Agriculture Organization of the United Nations (FAO) has unveiled two online resources, i.e., an interactive digital guide of the Resource Guide to Target 2 of the Kunming-Montreal Global Biodiversity Framework and a complementary e-course, to support countries and stakeholders in restoring degraded ecosystems. FAO authorities think the two online resources are an important step of FAO to contribute to the diverse needs of restoration stakeholder. （edited by Sylvia）
+The Food and Agriculture Organization of the United Nations (FAO) has unveiled two online resources, i.e., an interactive digital guide of the Resource Guide to Target 2 of the Kunming-Montreal Global Biodiversity Framework and a complementary e-course, to support countries and stakeholders in restoring degraded ecosystems. FAO authorities think the two online resources are an important step of FAO to contribute to the diverse needs of restoration stakeholder. （edited by Xiuzhi Chen）
 
 **2. [The Global Biodiversity Standard officially launched at COP16](https://www.biodiversitystandard.org/2024/11/28/november-2024-newsletter/)**
 
-The team of The Global Biodiversity Standard (TGBS) celebrated its launch at COP16, featuring the first certified sites in Colombia, Bolivia, and Uganda, including an advanced site by the Jane Goodall Institute and Ecosia. With workshops, new hubs in Latin America, and global endorsements, TGBS is gaining momentum in transforming biodiversity outcomes worldwide.（edited by Sylvia）
+The team of The Global Biodiversity Standard (TGBS) celebrated its launch at COP16, featuring the first certified sites in Colombia, Bolivia, and Uganda, including an advanced site by the Jane Goodall Institute and Ecosia. With workshops, new hubs in Latin America, and global endorsements, TGBS is gaining momentum in transforming biodiversity outcomes worldwide.（edited by Xiuzhi Chen）
 
 **3. [Improving access to undergraduate research using digitized natural history collections course-based research experiences](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.70038)**
 
-Researchers used digitized natural history collections data to demonstrate that leveraging adaptable open educational resources which utilize freely available data and analysis tools, can enhance the accessibility of undergraduate research. Additionally, they introduced the Biological Collections in Ecology and Evolution Network (BCEENET) community, which implements these digital open education resources.（edited by Sylvia）
+Researchers used digitized natural history collections data to demonstrate that leveraging adaptable open educational resources which utilize freely available data and analysis tools, can enhance the accessibility of undergraduate research. Additionally, they introduced the Biological Collections in Ecology and Evolution Network (BCEENET) community, which implements these digital open education resources.（edited by Xiuzhi Chen）
 
 **4. [Achieving higher standards in species distribution modeling by leveraging the diversity of available software](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07346)**
 
-This paper reviews the growing array of R packages for species distribution modeling (SDMs) and their integration into workflows. It introduces the new R package sdmverse, which catalogs and clusters SDM tools based on functionality, fostering a pluralistic approach to improve analyses. Through three documented case studies, scored against methodological standards, the authors demonstrate the benefits of combining multiple packages. The paper also identifies gaps and challenges in current SDM software development. （edited by Sylvia）
+This paper reviews the growing array of R packages for species distribution modeling (SDMs) and their integration into workflows. It introduces the new R package sdmverse, which catalogs and clusters SDM tools based on functionality, fostering a pluralistic approach to improve analyses. Through three documented case studies, scored against methodological standards, the authors demonstrate the benefits of combining multiple packages. The paper also identifies gaps and challenges in current SDM software development. （edited by Xiuzhi Chen）
 
 **5. [Global planted forest data for timber species](https://www.nature.com/articles/s41597-024-04125-y#Sec6)**
 
-Researchers have developed a species-level global planted forest dataset, named Planted Forest Timber Data, to aid in discerning whether certain timber species were harvested from natural forests or, often less restricted, planted forests. The dataset comprises ‘polygon’ and ‘non-polygon’ location-based data. The polygon location-based data were sourced from the World Resources Institute’s Spatial Database of Planted Trees v2.0, while the non-polygon data were derived from peer-reviewed literature and government documents.（edited by Sylvia and Meiling）
+Researchers have developed a species-level global planted forest dataset, named Planted Forest Timber Data, to aid in discerning whether certain timber species were harvested from natural forests or, often less restricted, planted forests. The dataset comprises ‘polygon’ and ‘non-polygon’ location-based data. The polygon location-based data were sourced from the World Resources Institute’s Spatial Database of Planted Trees v2.0, while the non-polygon data were derived from peer-reviewed literature and government documents.（edited by Xiuzhi Chen and Meiling）
 
 **6. [Avian communities of betel nut plantation and secondary forest in Taiwan (GBIF dataset)](https://www.gbif.org/dataset/6ef6360c-c904-4eab-87fe-7bd234cb5c42)**
 
-Researchers from the Taiwan Biodiversity Research Institute have published a dataset on avian communities in betel nut plantations and secondary forests in Taiwan. The dataset includes bird species data collected during the breeding season (March to May) in 2015 and 2016, across a total of 80 sites in five central Taiwan counties.（edited by Sylvia）
+Researchers from the Taiwan Biodiversity Research Institute have published a dataset on avian communities in betel nut plantations and secondary forests in Taiwan. The dataset includes bird species data collected during the breeding season (March to May) in 2015 and 2016, across a total of 80 sites in five central Taiwan counties.（edited by Xiuzhi Chen）
 
 **7.[TaiBIF volunteer developed an AI chatbot, Digital GBIFer](https://www.gbif.org/news/6aw2VFiEHYlqb48w86uKSf/chatipt-system-wins-the-2024-ebbe-nielsen-challenge)**
 
@@ -168,7 +168,7 @@ Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won th
 
 **Qianruo Wan** , Beijing Normal University
 
-**Sylvia** 
+**Xiuzhi Chen** , Max Planck Institute for Biogeochemistry (MPI BGC)
 
 ## October
 ### Science and Research (Recent journal articles with GBIF data use)
@@ -182,7 +182,7 @@ This study examines the effects of climate change on the medicinal orchid _Bulbo
 
 This study investigated the genetic diversity and population structure of four threatened _Calamus_ species in India, revealing significant genetic bottlenecks and deviations from Hardy-Weinberg equilibrium, indicating population decline. The research emphasized the need for targeted in-situ and ex-situ conservation strategies, including protecting genetically unique populations and addressing skewed sex ratios. Notably, the study also predicts predicted optimal ecological niches for _C. brandisii_ using MAXENT modeling. (edited by Linda)
 
-**Occurrence data from GBIF`
+`Occurrence data from GBIF`
 
 **3.[The influence of climate change on the potential distribution of _Ageratum conyzoides_ in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
 
