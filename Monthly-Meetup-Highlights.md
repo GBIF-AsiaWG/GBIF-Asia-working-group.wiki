@@ -13,18 +13,16 @@
 
 ## December 2024 Meeting
 
-### Date and Time
+### Date
 - December 5, 2024
 
-### Location
-- Virtual Meeting via Zoom
+### ZOOM
+- Recording: https://us06web.zoom.us/rec/share/0IkJBz2WOQo03awxb1eRUND9NhpDxSdkdN_jkVUooEWqD9202tj1FxGjSQ1EnUUd.jv9Vde-FLBHDYT_E?startTime=1733380735000
+- Password: h#7q?Zs3
 
-### Agenda
-agenda
+### 🌟Minutes
 
-### Minutes
-
- 🌟 I. GBIF Strategic Framework 2023-2027 and Ongoing Projects
+ I. GBIF Strategic Framework 2023-2027 and Ongoing Projects
 **Facilitated by:** Dr. Xu Zheping
 - **Focus Areas:**
   - Science and Research
@@ -37,7 +35,7 @@ agenda
   - Participation in International Meetings
 - **Looking Ahead:** Possibility of hosting a regional meeting in 2025.
 ---
- 🚀 II. WG Report
+  II. WG Report
 
 a) Science and Research WG
 
@@ -62,14 +60,14 @@ b) Community and Capacity WG
 
 -  Highlighted China's rich biodiversity and collection resources, with over 40,000 species and 371 herbaria with 22 million plant specimens. Also discussed the Index Herbarium and the Global Registry of Scientific Collections, and shared the experience and achievements in the construction of the second edition of the Index Herbarium of China. She mentioned the establishment of the Chinese Herbarium Registration System in 2020 and the nationwide survey of Specimen Preservation Institution conducted this year. The next steps include focusing on the current status of herbaria data and confirming the preservation status of specimens in these institutions.
 ---
- 💬 III. Discussion
+  III. Discussion
 - **GBIF Data & Herbarium Updates:** Challenges and a proposed case study record in Asia for GBIF data and open science.
 - **Newsletter Plan:** Detailed plan proposed by Xu, with encouragement for each subgroup to establish their objectives.
 - **Group Objectives:** Shared by Arman and Dr. Mishkat Ullah.
 - **Database Sharing:** Pakistan Museum of Natural History database to be shared with Xu.
 - **Herbarium Connection:** Experience of connecting GBIF data to the Vietnamese herbarium to be shared by Võ.
 ---
- 📝 IV. Next Steps
+  IV. Next Steps
 - **Newsletter Initiative:** Outlining the process for participation and sharing.
 - **Expert Presentations:** Establishing a protocol for warm-up presentations at each group meeting.
 - **Regional Plans:** Each group to develop plans in line with the GBIF Strategic Framework.
@@ -80,37 +78,27 @@ b) Community and Capacity WG
 
 ## November 2024 Meeting
 
-### Date and Time
+### Date 
 - November 10, 2024
-
-### Location
-- Virtual Meeting via Zoom
-
 
 ### Agenda
 - Welcome and introductions
-- Review of previous meeting's action items
-- Main discussion points
 - Q&A
 - Next steps and action items
 - Closing remarks
 
 ### Minutes
-- Summary of the discussions
-- Decisions made
-- Action items assigned
 
 # How to Join
 
-Information on how to join the meetings, including any necessary links or access codes.
+Email Dr. Zheping Xu through xuzp@mail.las.ac.cn
 
 # Discussion Topics
 
-A list of topics that were discussed in the meetings, organized by month.
 
 # Action Items
 
-A list of action items from the meetings, including who is responsible, the due date, and the status of completion.
+
 
 ---
 
