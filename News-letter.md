@@ -108,7 +108,7 @@ The Third International Symposium of Mapping Asia Plants was held at the Institu
 
 The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually. (edited by TaiBIF)
 
-### Infrastructure and data products(Data newly published on GBIF or other repository)
+### Infrastructure and data products (Data newly published on GBIF or other repository)
 
 
 **1. [FAO launches inclusive digital tools to support global efforts on biodiversity and ecosystem restoration](https://www.fao.org/ecosystem-restoration-monitoring/news/news-detail/fao-launches-inclusive-digital-tools/en)**
@@ -155,7 +155,7 @@ Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won th
 And thanks to
 
 ## October
-### Science and Research(Recent journal articles with GBIF data use)
+### Science and Research (Recent journal articles with GBIF data use)
 **1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (_Bulbophyllum odoratissimum_) and its main phorophyte (_Pistacia weinmannifolia_)](https://www.nature.com/articles/s41598-024-73248-4)**
 
 This study examines the effects of climate change on the medicinal orchid _Bulbophyllum odoratissimum_ and its main host tree _Pistacia weinmannifolia_. The results showed that under the SSP5-8.5 emissions scenario, suitable habitats for both species will decline, particularly in the southern part of their range, with potential habitat loss of over 56%. However, new niches may become available in the northern regions, where the overlap between the orchid and its host tree will increase. The study calls for prioritizing these areas as conservation zones for future preservation of both species. (edited by Linda)
@@ -248,7 +248,7 @@ The following topics will be discussed during the meeting:
 Both international and domestic experts will be warmly welcome to participate in and share their progress and insights of plants in Asia, either virtually or in person. If you have any questions, please feel free to contact us.
 Look forward to meeting with you in China.
 
-### Infrastructure and data products(Data newly published on GBIF or other repository)
+### Infrastructure and data products (Data newly published on GBIF or other repository)
 **1.[Ecological monitoring data of wetlands and detention ponds under the jurisdiction of the Water Resources Engineering Department of the Taipei City Government's Public Works Bureau](https://www.gbif.org/dataset/ba58cb3b-4d27-49fb-ab9a-9de29e734864)(GBIF dataset, 11,147 records, published on October 29, 2024)**
 
 This ecological monitoring data includes 13 wetlands and parks, such as Shezidao Wetland, Daotou Park, and Sheliu Wetland. The survey includes all vertebrates, and invertebrates include butterflies from the order Lepidoptera in the class Insecta, as well as all members of the order Odonata. (edited by Meiling)
