@@ -52,15 +52,27 @@ This study explored how climatic warming accelerates forest succession in Himala
 
 **1. [What’s next for ASEAN post COP 16?](https://www.aseanbiodiversity.org/news-events-jobs/whats-next-for-asean-post-cop-16/)**
 
+At COP 16, ASEAN Member States launched the ASEAN Biodiversity Plan (ABP) to tackle global biodiversity challenges. The conference addressed critical issues like biodiversity loss, climate change, and invasive species. Key outcomes include the establishment of the “Cali Fund” for equitable genetic resource use, stronger indigenous community involvement in conservation, and new initiatives for sustainable wildlife management. The ASEAN region is now positioned to enhance collaboration, funding, and policy coherence to protect biodiversity and achieve the Kunming-Montreal Global Biodiversity Framework (KM GBF) targets. (edited by Linda)
+
 **2. [Global OECMs Practice: Insights from China and International Case Studies Contribute to Common Pathways for Definition](https://iucn.org/blog/202411/global-oecms-practice-insights-china-and-international-case-studies-contribute-common-1)**
+
+A blog on IUCN explores the role of Other Effective Area-based Conservation Measures (OECMs) in achieving global biodiversity goals, particularly the 30x30 target. It highlights insights from China and international case studies, discussing the challenges and opportunities in OECM implementation. The article covers key discussions from the COP16 meeting, including the involvement of non-state actors, the launch of China’s first OECM fund, and the potential of OECMs in contributing to long-term biodiversity conservation. (edited by Linda)
 
 **3. [Over 40% of coral species face extinction – IUCN Red List](https://iucn.org/press-release/202411/over-40-coral-species-face-extinction-iucn-red-list)**
 
+The latest IUCN Red List assessment reveals that 44% of reef-building coral species are now at risk of extinction, a significant increase since the last evaluation in 2008. Climate change remains the leading threat, exacerbating coral bleaching and disease, while pollution and unsustainable fishing practices also contribute to coral declines. Urgent action to reduce greenhouse gas emissions and address local threats is critical for preserving these vital ecosystems that support biodiversity, coastal livelihoods, and climate regulation. (edited by Linda)
+
 **4. [COP 16 Decisions Reflection: How It Matters for the SEA Region and Beyond](https://www.greenpeace.org/southeastasia/story/66533/cop-16-decisions-reflection-how-it-matters-for-the-sea-region-and-beyond/)**
+
+A post by Greenpeace shows that COP 16 has brought vital decisions that shape the future of biodiversity in Southeast Asia and beyond, focusing on marine and coastal biodiversity, the inclusion of Indigenous Peoples and Local Communities (IP&LCs), and the resource mobilization necessary for conservation efforts. Key outcomes include new frameworks for protecting Ecologically or Biologically Significant Areas (EBSAs), addressing coral bleaching, and enhancing biodiversity-climate synergy. For Southeast Asia, the decisions emphasize the region's role in shaping biodiversity policies, ensuring that local communities and traditional knowledge are integral to conservation strategies. (edited by Linda)
 
 **5. [Inside Japan's 100-year project to monitor its deteriorating biodiversity](https://www.japantimes.co.jp/environment/2024/11/02/wildlife/japan-ecosystem-biodiversity-loss/)**
 
+According to an article in the Japan Times, Japan's "Monitoring Sites 1,000" project is a century-long initiative to track biodiversity across 1,000 key locations, from mountains to coral reefs. Launched in 2003, the project involves fixed-point observations of plants and animals to monitor environmental changes. With the support of volunteers and guidance from conservation groups, it provides valuable insights into how climate change and human activities are impacting Japan's diverse ecosystems. This ambitious effort showcases Japan's dedication to protecting its natural heritage. (edited by Linda)
+
 **6. [Traditional medicine and biodiversity highlighted at COP16](https://www.who.int/news/item/07-11-2024-cop16-connects-biodiversity-and-health-with-traditional-medicine-as-a-bridge)**
+
+According to a post by WHO, at CBD COP16, traditional medicine and biodiversity were spotlighted, with a focus on integrating One Health strategies to tackle biodiversity loss and zoonotic disease risks. The WHO Global Traditional Medicine Centre highlighted the importance of Indigenous knowledge in biodiversity conservation and global health frameworks. Key discussions included nature-based solutions for human health and new recommendations for cross-sector biodiversity and health strategies. COP16 also emphasized the need for increased funding and Indigenous community participation in shaping policies that bridge health, biodiversity, and traditional knowledge. (edited by Linda)
 
 ### Community and Capacity
 
