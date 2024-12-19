@@ -46,6 +46,8 @@ This study uncovered the intriguing relationship between precipitation patterns 
 
 A study explored the global potential distribution of Sweet Osmanthus (_Osmanthus fragrans_) under current and future climate scenarios using the MaxEnt model. Results revealed the species’ preference for warm, humid climates and highlight significant environmental factors affecting its distribution. Climate change is projected to shrink suitable habitats, shifting them southeastward. The findings provide valuable insights for conserving wild resources and developing climate-resilient varieties of this iconic landscaping tree. (edited by Linda)
 
+`Occurrence records of O. fragrans were collected from the Global Biodiversity Information Facility (GBIF, http://www.gbif.org/)`
+
 **8.[Changes in Distribution Ranges of Abies Species Dominating in the Forests of Northeast Asia Since the Last Glacial Maximum](https://onlinelibrary.wiley.com/doi/10.1111/jbi.15057)**
 
 This study revealed how climate changes since the Last Glacial Maximum have shaped the distribution of _Abies_ species in Northeast Asia. Using advanced climate models, researchers showed that past climatic oscillations led to significant shifts in the ranges of boreal and temperate firs. The findings highlight contrasting responses among species and project further changes under future global warming scenarios, urging adaptive forest conservation strategies. (edited by Linda)
