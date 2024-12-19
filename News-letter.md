@@ -14,23 +14,32 @@ New research revealed that Asia has fallen far behind in meeting global biodiver
 
 **2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
 
-A groundbreaking study unveiled the diverse plant species distribution along the elevation gradient in the remote Pangi region of the Western Himalaya. Researchers identified 771 plant species, revealing a peak in species richness at mid-elevations (2,400–3,300m). Native species dominated higher altitudes, while human activities and elevation negatively impacted overall species richness. Insights into species composition across different zones highlight the region’s ecological uniqueness, offering critical data for conservation strategies. (edited by Linda)
+A groundbreaking study unveiled the diverse plant species distribution along the elevation gradient in the remote Pangi region of the Western Himalaya. Researchers identified 771 plant species, revealing a peak in species richness at mid-elevations (2,400–3,300m). Native species dominated higher altitudes, while human activities and elevation negatively impacted overall species richness. Insights into species composition across different zones highlight the region’s ecological uniqueness, offering critical data for conservation strategies. (edited by Linda) 
+
+`REFERENCE: GBIF (2023) Global Biodiversity Information Facility. https://www.gbif.org/ (Accessed on 03 Jan 2023).`
 
 **3.[New Data on Distribution of _Pleurotus abieticola_ (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
 
-This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda) `REFERENCE: GBIF Occurrence Download, 2023. https://www.gbif.org/ ru/species/2526471. Accessed April 4, 2023.`
+This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda) 
+
+`REFERENCE: GBIF Occurrence Download, 2023. https://www.gbif.org/ ru/species/2526471. Accessed April 4, 2023.`
 
 **4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
 
-This study explored the genomic evolution of the critically endangered tree _Pellacalyx yunnanensis_, revealing how human activity and climate change have driven its population decline. By assembling a chromosome-level genome, the research uncovered reduced genetic diversity, harmful mutations, and the loss of crucial stress-response genes. The study suggested that the species' low adaptive potential, including the loss of seed dormancy, hindering its survival, offering vital insights for conservation efforts and the species' ability to adapt to future climate challenges. (edited by Linda) `Data come from the Global Biodiversity Information Facility (GBIF) (http://www.nsii.cn/; https://www.gbif.org/).`
+This study explored the genomic evolution of the critically endangered tree _Pellacalyx yunnanensis_, revealing how human activity and climate change have driven its population decline. By assembling a chromosome-level genome, the research uncovered reduced genetic diversity, harmful mutations, and the loss of crucial stress-response genes. The study suggested that the species' low adaptive potential, including the loss of seed dormancy, hindering its survival, offering vital insights for conservation efforts and the species' ability to adapt to future climate challenges. (edited by Linda) 
+
+`Data come from the Global Biodiversity Information Facility (GBIF) (http://www.nsii.cn/; https://www.gbif.org/).`
 
 **5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (_Syrmaticus reevesii_) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
 
-This study examined how land use changes and climate change are accelerating habitat loss for the endangered Reeves's pheasant (_Syrmaticus reevesii_) in China. Using habitat suitability models and ecological corridor analysis, the authors predicted significant habitat fragmentation by 2050, with the pheasant’s habitat shrinking by nearly 90%. The research highlights the urgent need for habitat restoration, the creation of ecological corridors, and stronger governmental cooperation to protect this species from further decline. (edited by Linda) `Acquired occurrence data for Reeves's pheasant in China from the 19th century through the GBIF (https://www.gbif.org/).`
+This study examined how land use changes and climate change are accelerating habitat loss for the endangered Reeves's pheasant (_Syrmaticus reevesii_) in China. Using habitat suitability models and ecological corridor analysis, the authors predicted significant habitat fragmentation by 2050, with the pheasant’s habitat shrinking by nearly 90%. The research highlights the urgent need for habitat restoration, the creation of ecological corridors, and stronger governmental cooperation to protect this species from further decline. (edited by Linda) 
+
+`Acquired occurrence data for Reeves's pheasant in China from the 19th century through the GBIF (https://www.gbif.org/).`
 
 **6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in _Scolopendra_ in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
 
 This study uncovered the intriguing relationship between precipitation patterns and genome size in _Scolopendra centipedes_ across mainland China. Using flow cytometry and phylogenetic analysis, researchers revealed three genome size groups linked to evolutionary clades. A striking negative correlation emerged: larger genomes are found in species inhabiting regions with narrow precipitation niches. This groundbreaking work highlights how climate and evolutionary history intertwine to shape genome size diversity. (edited by Linda)
+
 `Obtained species occurrence data from GBIF (accessed July 20, 2023, Yesson et al. ,2007)`
 
 **7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (_Osmanthus fragrans_) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
