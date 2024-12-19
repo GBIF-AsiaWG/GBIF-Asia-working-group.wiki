@@ -202,6 +202,8 @@ This study used MaxEnt and Wallace Ecological Modeling tools to predict the dist
 
 This study compared two modeling approaches, GARP and MaxEnt, to predict the geographic distribution of _Ceracris nigricornis_ in China, a pest that threatens crops like bamboo, rice, and corn. The results revealed that the suitable habitat for this pest is currently 128.91 million km² according to MaxEnt, with fluctuations in future climate scenarios—decreasing by 3.19% by the 2050s under SSP1-2.6 and increasing by 33.03% in the 2050s under SSP5-8.5. These findings suggested significant geographic shifts, with the pest's range expanding northward and southwestward, especially in regions like Sichuan and Yunnan province. (edited by Linda)
 
+`The distribution records of C. nigricornis were derived from the Global Biodiversity Information Facility (GBIF, 2023)`
+
 **6.[Predicting the Potential Distribution of Rare and Endangered _Emmenopterys henryi_ in China Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70403)**
 
 This study predicted the potential distribution of the endangered tree _Emmenopterys henryi_ in China, using a combination of Biomod2 and MaxEnt models based on 612 occurrence records and 22 environmental variables. The results showed that its current suitable habitat encompasses 176.53 million km², primarily in eastern, central, and southwestern China. However, under future climate change scenarios, its range is expected to decrease by by an average of 3.90%. Notably, the species' distribution centroid is projected to shift northeastward, indicating potential challenges for its conservation. (edited by Linda)
