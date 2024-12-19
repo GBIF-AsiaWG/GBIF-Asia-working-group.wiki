@@ -168,9 +168,7 @@ Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won th
 
 **Qianruo Wan** , Beijing Normal University
 
-**Sylvia** , 
-
-And thanks to
+**Sylvia** 
 
 ## October
 ### Science and Research (Recent journal articles with GBIF data use)
