@@ -190,6 +190,8 @@ This study investigated the genetic diversity and population structure of four t
 
 This study investigated the potential distribution of the invasive plant _Ageratum conyzoides_ in China, using advanced modeling techniques to predict its spread under current and future climate conditions. The results showed that its suitable habitat currently spans 1.47 million km² in central and southern China, and is expected to expand northeastward by 2060. The ensemble model used in this study demonstrated excellent predictive performance, with a TSS of 0.833 and an AUC of 0.971, highlighting the plant's potential risk to local ecosystems and agriculture. (edited by Linda)
 
+`Collected global geographic distribution information of A. conyzoides from the Global Biodiversity Information Facility (GBIF, Ageratum conyzoides L. (gbif.org))`
+
 **4.[Modeling the Current and Future Distribution of _Indianthus virgatus_ (Roxb.) Suksathan & Borchs.: A Monotypic Plant Endemic to the Western Ghats-Sri Lanka Biodiversity Hotspot](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70489)**
 
 This study used MaxEnt and Wallace Ecological Modeling tools to predict the distribution of _Indianthus virgatus_, an endemic plant of the Western Ghats and Sri Lanka, under current and future climate scenarios. The results showed excellent model performance (AUC: 0.958 and 0.93) and predicted significant habitat loss, particularly under the RCP85 scenario. The species thar are facing reduced habitat suitability underscore the urgent need for conservation actions. (edited by Linda)
