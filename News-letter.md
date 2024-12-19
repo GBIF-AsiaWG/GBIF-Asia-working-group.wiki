@@ -18,7 +18,7 @@ A groundbreaking study unveiled the diverse plant species distribution along the
 
 **3.[New Data on Distribution of _Pleurotus abieticola_ (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
 
-This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda)
+This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda) `GBIF Occurrence Download, 2023. https://www.gbif.org/ ru/species/2526471. Accessed April 4, 2023.`
 
 **4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
 
