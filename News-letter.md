@@ -31,6 +31,7 @@ This study examined how land use changes and climate change are accelerating hab
 **6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in _Scolopendra_ in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
 
 This study uncovered the intriguing relationship between precipitation patterns and genome size in _Scolopendra centipedes_ across mainland China. Using flow cytometry and phylogenetic analysis, researchers revealed three genome size groups linked to evolutionary clades. A striking negative correlation emerged: larger genomes are found in species inhabiting regions with narrow precipitation niches. This groundbreaking work highlights how climate and evolutionary history intertwine to shape genome size diversity. (edited by Linda)
+`Obtained species occurrence data from GBIF (accessed July 20, 2023, Yesson et al. ,2007)`
 
 **7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (_Osmanthus fragrans_) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
 
