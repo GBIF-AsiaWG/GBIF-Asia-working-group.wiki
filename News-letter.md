@@ -52,6 +52,8 @@ A study explored the global potential distribution of Sweet Osmanthus (_Osmanthu
 
 This study revealed how climate changes since the Last Glacial Maximum have shaped the distribution of _Abies_ species in Northeast Asia. Using advanced climate models, researchers showed that past climatic oscillations led to significant shifts in the ranges of boreal and temperate firs. The findings highlight contrasting responses among species and project further changes under future global warming scenarios, urging adaptive forest conservation strategies. (edited by Linda)
 
+`Sourced presence points data for A. holophylla, A. nephrolepis and A. sachalinensis from the Global Biodiversity Information Facility (GBIF.org ,2024)`
+
 **9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic _Changnienia amoena_ (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
 
 This study investigated the impact of climate change on the distribution of the endangered and endemic orchid _Changnienia amoena_ in China using ensemble modeling and gap analysis. The findings revealed significant habitat loss and fragmentation under future climate scenarios, with only a small fraction of its suitable areas currently under protection. By leveraging GBIF data for environmental variables, the research underscored the urgent need for expanded conservation efforts. This analysis provides crucial insights into orchid conservation under climate change, guiding strategies for safeguarding China's unique biodiversity.  (edited by Linda) 
