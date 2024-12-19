@@ -214,6 +214,8 @@ This study predicted the potential distribution of the endangered tree _Emmenopt
 
 This study assessed the invasion risk of 250 alien woody species in potential national park sites in Xinjiang, China, using species distribution modeling under climate change. The results revealed that the Altai Kanas National Park faces a significantly higher risk of forest invasion than other nature reserves, with species such as _Acer negundo_ and _Robinia pseudoacacia_ posing the greatest threat. These findings underscored the importance of proactive management to protect ecosystems from invasive species. (edited by Linda)
 
+`The distribution data of alien woody species were downloaded from the Global Biodiversity Information Facility (GBIF; https://www.gbif.org/) database`
+
 **8.[Prediction of Potential Suitable Area of _Ziziphus jujube_ in Tuha Basin Based on MaxEnt Model(in Chinese)](https://www.casb.org.cn/CN/10.11924/j.issn.1000-6850.casb2023-0900)**
 
 This study used the Maxent model to predict the potential suitable areas for _Ziziphus jujube_ in Tuha Basin under current and future climate conditions. The findings highlighted that suitable areas are mainly concentrated in low-altitude regions and transitional zones from mountains to plains, with elevation being a key factor influencing distribution. This research provides scientific support for the development planning of the region's jujube industry. (edited by Linda)
