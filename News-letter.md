@@ -208,6 +208,8 @@ This study compared two modeling approaches, GARP and MaxEnt, to predict the geo
 
 This study predicted the potential distribution of the endangered tree _Emmenopterys henryi_ in China, using a combination of Biomod2 and MaxEnt models based on 612 occurrence records and 22 environmental variables. The results showed that its current suitable habitat encompasses 176.53 million km², primarily in eastern, central, and southwestern China. However, under future climate change scenarios, its range is expected to decrease by by an average of 3.90%. Notably, the species' distribution centroid is projected to shift northeastward, indicating potential challenges for its conservation. (edited by Linda)
 
+`we carried out comprehensive surveys for E. henryi wild populations in Anhui, Jiangsu, and Zhejiang, and other provinces in East China to acquire their spatial localities; (2) searching through resource sharing platforms, which include the Global Biodiversity Information Facility (GBIF, https://www.gbif.org/)`
+
 **7.[An Invasion Risk Assessment of Alien Woody Species in Potential National Park Sites in Xinjiang, China, Under Climate Change](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70394)**
 
 This study assessed the invasion risk of 250 alien woody species in potential national park sites in Xinjiang, China, using species distribution modeling under climate change. The results revealed that the Altai Kanas National Park faces a significantly higher risk of forest invasion than other nature reserves, with species such as _Acer negundo_ and _Robinia pseudoacacia_ posing the greatest threat. These findings underscored the importance of proactive management to protect ecosystems from invasive species. (edited by Linda)
