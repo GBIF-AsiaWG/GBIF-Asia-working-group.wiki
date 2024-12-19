@@ -220,6 +220,8 @@ This study assessed the invasion risk of 250 alien woody species in potential na
 
 This study used the Maxent model to predict the potential suitable areas for _Ziziphus jujube_ in Tuha Basin under current and future climate conditions. The findings highlighted that suitable areas are mainly concentrated in low-altitude regions and transitional zones from mountains to plains, with elevation being a key factor influencing distribution. This research provides scientific support for the development planning of the region's jujube industry. (edited by Linda)
 
+`The geographical distribution data of Ziziphus jujube mainly originate from the Global Biodiversity Information Facility (GBIF) (http://www.gbif.org/).`
+
 ### Policy and Partnerships
 **1.[IUCN welcomes 12 new sites from Brazil, China, Colombia, France, Saudi Arabia and Zambia to the Green List](https://iucn.org/news/202410/iucn-welcomes-12-new-sites-brazil-china-colombia-france-saudi-arabia-and-zambia-green)**
 
