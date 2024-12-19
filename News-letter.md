@@ -180,9 +180,11 @@ This study examines the effects of climate change on the medicinal orchid _Bulbo
 
 **Data referenced in work** `https://doi.org/10.15468/dl.2422n2` `https://doi.org/10.15468/dl.d52jkb` `https://doi.org/10.15468/dl.3wrjh8` `https://doi.org/10.15468/dl.mt3khq` `https://doi.org/10.15468/dl.kpj6e5`
 
-**2.[Genetic diversity and population structure of threatened _Calamus_ species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)(Tree Genetics & Genomes, DOI: 10.1007/s11295-024-01671-9)**
+**2.[Genetic diversity and population structure of threatened _Calamus_ species in India: implications for In-situ and Ex-situ conservation](https://link.springer.com/article/10.1007/s11295-024-01671-9)**
 
 This study investigated the genetic diversity and population structure of four threatened _Calamus_ species in India, revealing significant genetic bottlenecks and deviations from Hardy-Weinberg equilibrium, indicating population decline. The research emphasized the need for targeted in-situ and ex-situ conservation strategies, including protecting genetically unique populations and addressing skewed sex ratios. Notably, the study also predicts predicted optimal ecological niches for _C. brandisii_ using MAXENT modeling. (edited by Linda)
+
+**Data referenced in work** `DOI: 10.1007/s11295-024-01671-9`
 
 **3.[The influence of climate change on the potential distribution of _Ageratum conyzoides_ in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.11513)**
 
