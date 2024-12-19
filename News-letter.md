@@ -10,30 +10,43 @@
 ### Science and Research (Recent journal articles with GBIF data use)
 **1.[Study finds most Asian countries are far behind biodiversity targets for protected areas](https://www.ox.ac.uk/news/2022-11-29-study-finds-most-asian-countries-are-far-behind-biodiversity-targets-protected-areas)**
 
-New research reveals that Asia has fallen far behind in meeting global biodiversity targets, with only 13.2% of its land designated as protected by 2020—well below the global goal of 17%. Without significant intervention, Asia is projected to miss the 2030 target of 30% protected land by a wide margin. The study highlights key challenges, including habitat loss driven by rapid population growth, and offers actionable strategies, such as transboundary conservation and restoring degraded landscapes, to reverse the trend.
+New research revealed that Asia has fallen far behind in meeting global biodiversity targets, with only 13.2% of its land designated as protected by 2020—well below the global goal of 17%. Without significant intervention, Asia is projected to miss the 2030 target of 30% protected land by a wide margin. The study highlights key challenges, including habitat loss driven by rapid population growth, and offers actionable strategies, such as transboundary conservation and restoring degraded landscapes, to reverse the trend. (edited by Linda)
+
 **2.[Distribution of plant species along the elevation gradient in Pangi, a high altitude and remote eco-region in Western Himalaya, India](https://link.springer.com/article/10.1007/s11629-023-8258-4)**
 
-A groundbreaking study unveiled the diverse plant species distribution along the elevation gradient in the remote Pangi region of the Western Himalaya. Researchers identified 771 plant species, revealing a peak in species richness at mid-elevations (2,400–3,300m). Native species dominated higher altitudes, while human activities and elevation negatively impacted overall species richness. Insights into species composition across different zones highlight the region’s ecological uniqueness, offering critical data for conservation strategies.
+A groundbreaking study unveiled the diverse plant species distribution along the elevation gradient in the remote Pangi region of the Western Himalaya. Researchers identified 771 plant species, revealing a peak in species richness at mid-elevations (2,400–3,300m). Native species dominated higher altitudes, while human activities and elevation negatively impacted overall species richness. Insights into species composition across different zones highlight the region’s ecological uniqueness, offering critical data for conservation strategies. (edited by Linda)
 
-**3.[New Data on Distribution of Pleurotus abieticola (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
+**3.[New Data on Distribution of _Pleurotus abieticola_ (Pleurotaceae, Agaricales, Basidiomycota) in Russia](https://link.springer.com/article/10.1134/S2079086424600826)**
+
+This study shed light on new findings on the rare mushroom species _Pleurotus abieticola_, which is located in northeastern Russia and the Northern Urals. It is a rare species found in Europe, Asia, and North America, and has also been recorded in several Russian regions. The research compares its genetic data with other global specimens, providing a detailed description of its morphology, distribution, and ecology. These insights contribute to a deeper understanding of the species’ range and characteristics. (edited by Linda)
 
 **4.[Chromosomal-Level Genome Suggests Adaptive Constraints Leading to the Historical Population Decline in an Extremely Endangered Plant](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.14045)**
 
-**5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (Syrmaticus reevesii) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
+This study explored the genomic evolution of the critically endangered tree _Pellacalyx yunnanensis_, revealing how human activity and climate change have driven its population decline. By assembling a chromosome-level genome, the research uncovered reduced genetic diversity, harmful mutations, and the loss of crucial stress-response genes. The study suggested that the species' low adaptive potential, including the loss of seed dormancy, hindering its survival, offering vital insights for conservation efforts and the species' ability to adapt to future climate challenges. (edited by Linda)
 
+**5.[Land Use and Climate Change Accelerate the Loss of Habitat and Ecological Corridor to Reeves's Pheasant (_Syrmaticus reevesii_) in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70618)**
 
-**6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in Scolopendra in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
+This study examined how land use changes and climate change are accelerating habitat loss for the endangered Reeves's pheasant (_Syrmaticus reevesii_) in China. Using habitat suitability models and ecological corridor analysis, the authors predicted significant habitat fragmentation by 2050, with the pheasant’s habitat shrinking by nearly 90%. The research highlights the urgent need for habitat restoration, the creation of ecological corridors, and stronger governmental cooperation to protect this species from further decline. (edited by Linda)
 
+**6.[Spatial and Temporal Variation of Precipitation Drives the Genome Size Variation in _Scolopendra_ in Chinese Mainland](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70580)**
 
-**7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (Osmanthus fragrans) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
+This study uncovered the intriguing relationship between precipitation patterns and genome size in _Scolopendra centipedes_ across mainland China. Using flow cytometry and phylogenetic analysis, researchers revealed three genome size groups linked to evolutionary clades. A striking negative correlation emerged: larger genomes are found in species inhabiting regions with narrow precipitation niches. This groundbreaking work highlights how climate and evolutionary history intertwine to shape genome size diversity. (edited by Linda)
 
+**7.[Predicting the Global Potential Suitable Areas of Sweet Osmanthus (_Osmanthus fragrans_) Under Current and Future Climate Scenarios](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70435)**
+
+A study explored the global potential distribution of Sweet Osmanthus (_Osmanthus fragrans_) under current and future climate scenarios using the MaxEnt model. Results revealed the species’ preference for warm, humid climates and highlight significant environmental factors affecting its distribution. Climate change is projected to shrink suitable habitats, shifting them southeastward. The findings provide valuable insights for conserving wild resources and developing climate-resilient varieties of this iconic landscaping tree. (edited by Linda)
 
 **8.[Changes in Distribution Ranges of Abies Species Dominating in the Forests of Northeast Asia Since the Last Glacial Maximum](https://onlinelibrary.wiley.com/doi/10.1111/jbi.15057)**
 
-**9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic Changnienia amoena (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
+This study revealed how climate changes since the Last Glacial Maximum have shaped the distribution of _Abies_ species in Northeast Asia. Using advanced climate models, researchers showed that past climatic oscillations led to significant shifts in the ranges of boreal and temperate firs. The findings highlight contrasting responses among species and project further changes under future global warming scenarios, urging adaptive forest conservation strategies. (edited by Linda)
+
+**9.[Assessment of Climate Change Impacts on the Distribution of Endangered and Endemic _Changnienia amoena_ (Orchidaceae) Using Ensemble Modeling and Gap Analysis in China](https://onlinelibrary.wiley.com/doi/10.1002/ece3.70636)**
+
+This study investigated the impact of climate change on the distribution of the endangered and endemic orchid _Changnienia amoena_ in China using ensemble modeling and gap analysis. The findings revealed significant habitat loss and fragmentation under future climate scenarios, with only a small fraction of its suitable areas currently under protection. By leveraging GBIF data for environmental variables, the research underscored the urgent need for expanded conservation efforts. This analysis provides crucial insights into orchid conservation under climate change, guiding strategies for safeguarding China's unique biodiversity.  (edited by Linda) 
 
 **10.[Accelerated succession in Himalayan alpine treelines under climatic warming](https://www.nature.com/articles/s41477-024-01855-0)**
 
+This study explored how climatic warming accelerates forest succession in Himalayan alpine treelines. By examining the competition and succession strategies of birch and fir, the authors found that fir outpaces birch in both recruitment and upward movement, with warming predicted to speed up this trend. The research highlights the rapid dominance of late-successional species over early pioneers, offering critical insights into the future dynamics of alpine forests and their potential impacts on ecosystem services. (edited by Linda)
 
 ### Policy and Partnerships
 
@@ -81,7 +94,7 @@ The Third International Symposium of Mapping Asia Plants was held at the Institu
 
 **8.[2024 TaiBIF data mobilization and workshop](https://portal.taibif.tw/article/5048/)**
 
-The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually.(edited by TaiBIF)
+The 2024 TaiBIF workshop, held over three days at Academia Sinica, focused on enhancing skills for biodiversity data sharing and publishing. Participants from diverse backgrounds learned about data cleaning, mobilizing, and data use through basic to advanced courses. Hands-on training included OpenRefine, TaiBIF open data toolkit (ODT), and publishing data on IPT. Advanced sessions covered data use, avoiding misuse, and data papers to enhance visibility and collaboration. The event also emphasized community building through volunteer training and will be held annually. (edited by TaiBIF)
 
 ### Infrastructure and data products(Data newly published on GBIF or other repository)
 
