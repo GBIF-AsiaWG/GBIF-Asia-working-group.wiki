@@ -170,6 +170,18 @@ Digital GBIFer (old name: CoreTech Assistant) for GBIF Asia community and won th
 
 **Xiuzhi Chen** , Max Planck Institute for Biogeochemistry (MPI BGC)
 
+**And thanks for contribution for the suggested news**
+
+**Zhaocui Meng**, Institute of Oceanology, Chinese Academy of Sciences
+
+**Yannan Fan**, GigaScience Press
+
+**Zhi-Pang Huang**, Dali Univeristy
+
+**Melissa Liu**, TaiBIF
+
+**Pakorn Nalinrachatakan**, Chulalongkorn University
+
 ## October
 ### Science and Research (Recent journal articles with GBIF data use)
 **1.[Climate change will decrease the coverage of suitable niches for Asian medicinal orchid (_Bulbophyllum odoratissimum_) and its main phorophyte (_Pistacia weinmannifolia_)](https://www.nature.com/articles/s41598-024-73248-4)**
