@@ -3,9 +3,9 @@
 
 - [Latest Meetings](#latest-meetings)
 - [Meeting Archive](#meeting-archive)
+  - [March 2025 Meeting](#march-2025-meeting)
   - [December 2024 Meeting](#december-2024-meeting)
   - [November 2024 Meeting](#november-2024-meeting)
-  - [March 2025 Meeting](#march-2025-meeting)
 - [How to Join](#how-to-join)
 - [Discussion Topics](#discussion-topics)
 - [Action Items](#action-items)
